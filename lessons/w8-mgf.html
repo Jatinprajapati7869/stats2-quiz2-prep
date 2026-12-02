@@ -9,6 +9,7 @@
 <a href="../index.html" class=""><span class="tick"></span>Start here</a>
 <a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
 <a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<a href="../highyield.html" class=""><span class="tick"></span>High-yield (80/20)</a>
 <h4>Weeks</h4>
 <details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
 <a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
@@ -91,7 +92,7 @@
 <a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
 <a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
 <a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
-<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w8.html">Week 8</a> › Lesson</div><span class="tag b">Week 8</span><span class="tag hi">High weight</span><span class="tag">~40 min</span>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w8.html">Week 8</a> › Lesson</div><span class="tag b">Week 8</span><span class="tag hi">High weight</span><span class="tag yield">High-yield</span><span class="tag">~40 min</span>
 <h1>Moment generating functions: one function that stores a whole distribution</h1>
 <p class="muted">What \(M_X(\lambda)=\mathbb{E}[e^{\lambda X}]\) is, how to read a PMF back from it, how to pull out moments, why sums become products, and how it gives the Chernoff bound.</p>
 <h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Expectation of a function</b><p>\(\mathbb{E}[g(X)]=\sum_xg(x)\,p_X(x)\) for a discrete variable, or \(\int g(x)f_X(x)\,dx\) for a continuous one. You weight each value of \(g\) by its probability.</p></div><div class="card"><b>Rules for \(e\)</b><p>\(e^0=1\), \(e^ae^b=e^{a+b}\) and \((e^a)^n=e^{na}\). So \(e^{2\lambda}\cdot e^{3\lambda}=e^{5\lambda}\).</p></div><div class="card"><b>The series for \(e^u\)</b><p>\(e^u=1+u+\tfrac{u^2}{2!}+\tfrac{u^3}{3!}+\cdots\). For example \(e^{0.1}\approx1+0.1+0.005=1.105\).</p></div><div class="card"><b>Independence and products</b><p>If \(U\) and \(V\) are independent, \(\mathbb{E}[UV]=\mathbb{E}[U]\,\mathbb{E}[V]\). This one fact makes MGFs of sums easy.</p></div>

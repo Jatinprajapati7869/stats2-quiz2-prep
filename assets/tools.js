@@ -94,4 +94,32 @@ T.plan=function(){const p=LS.get('sq-plan',{});document.querySelectorAll('input[
 T.home=function(){const d=SQ.done();const st=LS.get('sq-stats',{});let tn=0,tc=0;Object.values(st).forEach(v=>{tn+=v.n;tc+=v.c;});const ids=window.SQ_ALLPAGES||[];const L=ids.filter(x=>x[2]==='L');
   const el=$('#hstats');if(el)el.innerHTML=`<div><b>${L.filter(x=>d[x[0]]).length}/${L.length}</b><small>lessons done</small></div><div><b>${tn}</b><small>questions tried</small></div><div><b>${tn?Math.round(100*tc/tn):0}%</b><small>accuracy</small></div><div><b>${SQ.streakCount()}</b><small>day streak</small></div><div><b>${Object.values(LS.get('sq-mist',{})).filter(m=>!m.fixed).length}</b><small>mistakes to fix</small></div>`;
   const nx=L.find(x=>!d[x[0]]);const c=$('#hcontinue');if(c&&nx){c.href='lessons/'+nx[0]+'.html';c.textContent=d&&Object.keys(d).length?'Continue where you left off →':'Start lesson 1 →';}};
+
+/* ---------- high-yield focused quiz ---------- */
+T.highyield=function(){
+  const box=$('#yquiz'), start=$('#ystart'); if(!box||!start) return;
+  const subs=new Set((window.SQ_YIELD&&SQ_YIELD.subs)||[]);
+  function pool(){
+    let p=SQ_BANK.filter(q=>subs.has(q.sub));
+    const hard=shuffleArr(p.filter(q=>q.d>=2)), easy=shuffleArr(p.filter(q=>q.d<2));
+    p=hard.concat(easy);
+    const g={}; p.forEach(q=>(g[q.sub]=g[q.sub]||[]).push(q));
+    const ks=shuffleArr(Object.keys(g)); const out=[]; let j=0;
+    while(out.length<20 && j<800){const k=ks[j%ks.length]; if(g[k]&&g[k].length) out.push(g[k].shift()); j++;}
+    return out;
+  }
+  let qs=[], i=0, run={n:0,c:0};
+  function paint(){const el=document.createElement('div'); box.innerHTML=''; box.appendChild(el);
+    const q=qs[i]; if(!q){const st=LS.get('sq-stats',{});
+      const rows=Object.entries(st).filter(([k,v])=>subs.has(k)&&v.n>=1&&SQ_SUBS[k]).map(([k,v])=>[k,v.c/v.n,v.n,SQ_SUBS[k].name]).sort((a,b)=>a[1]-b[1]);
+      box.innerHTML=`<div class="card"><p>Score: <b>${run.c}/${run.n}</b> on this set.</p>` +
+        (rows.length?('<p>How you are doing on these subtopics (this browser):</p><ul>'+rows.map(r=>`<li><a href="lessons/${r[0]}.html">${r[3]}</a> — ${Math.round(100*r[1])}% of ${r[2]}</li>`).join('')+'</ul>'):'') +
+        '<p><button class="btn" type="button" id="yagain">Try another set</button></p></div>';
+      const a=$('#yagain'); if(a)a.onclick=begin; SQ.math(box); return;}
+    SQ.render(el, Object.assign({}, q, {q:`<b>${i+1} / ${qs.length}.</b> `+q.q}), {onAnswer(ok){run.n++; if(ok)run.c++; const b=document.createElement('p'); b.innerHTML=`<button class="btn primary" type="button">${i+1===qs.length?'See my score':'Next question'}</button>`; el.appendChild(b); b.querySelector('button').onclick=()=>{i++; paint();};}});
+  }
+  function begin(){qs=pool(); i=0; run={n:0,c:0}; start.disabled=true; paint();}
+  start.onclick=begin;
+};
+
 })();

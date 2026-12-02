@@ -56,8 +56,10 @@ for n in range(1, 9):
         W['qs'].append(q)
     WEEKS.append(W)
 LESSON = {l['id']: l for W in WEEKS for l in W['lessons']}
-import gen_practice
+import gen_practice, yield_analysis
 BANK = gen_practice.bank()
+YIELD = yield_analysis.analyse(WEEKS)
+YIELD_IDS = set(YIELD['high'])
 SUBS = {}
 for W in WEEKS:
     for l in W['lessons']: SUBS[l['sub']] = dict(name=l.get('subname', l['title']), w=W['num'], href=f"lessons/{l['id']}.html")
@@ -67,7 +69,7 @@ for q in BANK:
 # ---------------- page shell ----------------
 def side(p, active):
     s = [f'<h4>Start here</h4>']
-    for href, label, pid in [('index.html', 'Start here', 'home'), ('how.html', 'How to use this site', 'how'), ('plan.html', 'Day-by-day study plan', 'plan')]:
+    for href, label, pid in [('index.html', 'Start here', 'home'), ('how.html', 'How to use this site', 'how'), ('plan.html', 'Day-by-day study plan', 'plan'), ('highyield.html', 'High-yield (80/20)', 'highyield')]:
         s.append(f'<a href="{p}{href}" class="{"current" if active == pid else ""}"><span class="tick"></span>{label}</a>')
     s.append('<h4>Weeks</h4>')
     for W in WEEKS:
@@ -121,7 +123,7 @@ def lesson_page(l, W, prev, nxt):
         c = dict(ck[key]); c['id'] = f"{l['id']}-{key}"; c['sub'] = l['sub']; c['w'] = W['num']; c['href'] = f"lessons/{l['id']}.html"
         c = shuffle(c, c['id'])
         return '<div class="small muted" style="margin-top:14px">Check your understanding</div>' + check_html(c)
-    b = [f'<span class="tag b">Week {W["num"]}</span>' + (f'<span class="tag hi">High weight</span>' if W['num'] >= 5 else '') + f'<span class="tag">~{l.get("mins", 20)} min</span>',
+    b = [f'<span class="tag b">Week {W["num"]}</span>' + (f'<span class="tag hi">High weight</span>' if W['num'] >= 5 else '') + (f'<span class="tag yield">High-yield</span>' if l['id'] in YIELD_IDS else '') + f'<span class="tag">~{l.get("mins", 20)} min</span>',
          f'<h1>{l["title"]}</h1>', f'<p class="muted">{l.get("lead", "")}</p>']
     if l.get('flag'): b.append(f'<div class="box note"><h4>Heads-up</h4>{md(l["flag"])}</div>')
     b.append(sec('prereq', '1. What you need first', ''.join(f'<div class="card"><b>{t}</b>{md(x)}</div>' for t, x in l['pre']) + chk('pre')))
@@ -146,7 +148,7 @@ def lesson_page(l, W, prev, nxt):
 
 # ---------------- solved assignment question page ----------------
 def q_page(q, W, prev, nxt):
-    b = [f'<span class="tag b">Week {W["num"]}</span><span class="tag">{"Practice assignment" if q["src"] == "PA" else "Graded assignment"}{" (extra set)" if q["src"].endswith("+") else ""}</span>',
+    b = [f'<span class="tag b">Week {W["num"]}</span><span class="tag">{"Practice assignment" if q["src"] == "PA" else "Graded assignment"}{" (extra set)" if q["src"].endswith("+") else ""}</span>' + (f'<span class="tag yield">High-yield</span>' if q.get('lesson') in YIELD_IDS else ''),
          f'<h1>Week {W["num"]} {q["src"].rstrip("+")} Q{q["n"]}</h1>']
     if q.get('note'): b.append(f'<div class="box note"><h4>Note</h4>{md(q["note"])}</div>')
     opts = ''
@@ -183,10 +185,10 @@ def week_page(W, prev, nxt):
     n = W['num']
     b = [f'<span class="tag b">Week {n}</span>' + ('<span class="tag hi">Part of the 70% block</span>' if n >= 5 else '<span class="tag">Part of the 30% block</span>'), f'<h1>Week {n}: {W["title"]}</h1>', md(W['blurb'])]
     if W.get('unclear'): b.append('<div class="box note"><h4>Unclear spots flagged</h4><ul>' + ''.join(f'<li>{u}</li>' for u in W['unclear']) + '</ul></div>')
-    b.append('<h2 id="path">Your lesson path</h2><ol class="journey">' + ''.join(f'<li><div><a href="../lessons/{l["id"]}.html" data-pid="{l["id"]}"><b>{l["title"]}</b> <span class="tick"></span></a><div class="small muted">{l.get("lead", "")}</div></div></li>' for l in W['lessons']) + f'<li><div><a href="../practice/w{n}.html"><b>New practice questions</b></a><div class="small muted">{sum(1 for q in BANK if q["w"] == n)} fresh questions, checked instantly.</div></div></li></ol>')
+    b.append('<h2 id="path">Your lesson path</h2><ol class="journey">' + ''.join(f'<li><div><a href="../lessons/{l["id"]}.html" data-pid="{l["id"]}"><b>{l["title"]}</b> <span class="tick"></span></a>{" <span class=\"tag yield\">High-yield</span>" if l["id"] in YIELD_IDS else ""}<div class="small muted">{l.get("lead", "")}</div></div></li>' for l in W['lessons']) + f'<li><div><a href="../practice/w{n}.html"><b>New practice questions</b></a><div class="small muted">{sum(1 for q in BANK if q["w"] == n)} fresh questions, checked instantly.</div></div></li></ol>')
     for src, lab in [('PA', 'Practice assignment, fully solved'), ('GA', 'Graded assignment, fully solved')]:
         k = [q for q in W['qs'] if q['src'].startswith(src)]
-        if k: b.append(f'<h2 id="{src.lower()}">{lab}</h2><ul>' + ''.join(f'<li><a href="../q/{q["slug"]}.html" data-pid="{q["slug"]}">Q{q["n"]}{" (extra)" if q["src"].endswith("+") else ""}</a> <span class="tick"></span>: {q["c"]}</li>' for q in k) + '</ul>')
+        if k: b.append(f'<h2 id="{src.lower()}">{lab}</h2><ul>' + ''.join(f'<li><a href="../q/{q["slug"]}.html" data-pid="{q["slug"]}">Q{q["n"]}{" (extra)" if q["src"].endswith("+") else ""}</a> <span class="tick"></span>{" <span class=\"tag yield\">High-yield</span>" if q.get("lesson") in YIELD_IDS else ""}: {q["c"]}</li>' for q in k) + '</ul>')
     b.append('<h2 id="cheat">Cheat sheet</h2><div class="card"><ul>' + ''.join(f'<li>{c}</li>' for c in W['cheat']) + '</ul></div>')
     b.append('<h2 id="pairs">Confused pairs</h2>' + pairs_table(W['pairs']))
     b.append('<h2 id="gloss">Glossary</h2>' + '<dl>' + ''.join(f'<dt><b>{t}</b></dt><dd>{d}</dd>' for t, d in W['gloss']) + '</dl>')
@@ -201,7 +203,7 @@ def tool(rel, title, body, active, depth=0, extra=''):
     write(rel, page(title, body, depth, active=active, scripts=TOOLJS.format(p='../' * depth) + extra))
 
 def build():
-    seq = [('index.html', 'Start here'), ('how.html', 'How to use this site'), ('plan.html', 'Study plan')]
+    seq = [('index.html', 'Start here'), ('how.html', 'How to use this site'), ('plan.html', 'Study plan'), ('highyield.html', 'High-yield (80/20)')]
     for W in WEEKS:
         n = W['num']; seq.append((f'weeks/w{n}.html', f'Week {n} overview'))
         seq += [(f'lessons/{l["id"]}.html', l['title']) for l in W['lessons']]
@@ -227,17 +229,18 @@ def build():
     for q in BANK:
         q = shuffle(q, q['id']); q['subname'] = SUBS[q['sub']]['name']; q['href'] = f'practice/w{q["w"]}.html'; bank.append(q)
     flash = [dict(w=W['num'], f=f, b=bk) for W in WEEKS for f, bk in W['flash']]
-    write('assets/data/bank.js', 'window.SQ_BANK=' + json.dumps(bank, ensure_ascii=False) + ';\nwindow.SQ_SUBS=' + json.dumps(SUBS, ensure_ascii=False) + ';\nwindow.SQ_FLASH=' + json.dumps(flash, ensure_ascii=False) + ';\nwindow.SQ_MOCKS=' + json.dumps(gen_practice.mocks(bank), ensure_ascii=False) + ';\n')
+    yjs = dict(subs=YIELD['high'], cutoff=YIELD['cutoff'], n_topics=YIELD['n_topics'], cover=round(100*YIELD['cover80'], 1), cover20=round(100*YIELD['cover20'], 1))
+    write('assets/data/bank.js', 'window.SQ_BANK=' + json.dumps(bank, ensure_ascii=False) + ';\nwindow.SQ_SUBS=' + json.dumps(SUBS, ensure_ascii=False) + ';\nwindow.SQ_FLASH=' + json.dumps(flash, ensure_ascii=False) + ';\nwindow.SQ_MOCKS=' + json.dumps(gen_practice.mocks(bank), ensure_ascii=False) + ';\nwindow.SQ_YIELD=' + json.dumps(yjs, ensure_ascii=False) + ';\n')
     idx = []
     for W in WEEKS:
         idx.append(dict(t=f'Week {W["num"]}: {W["title"]}', k='Week overview', u=f'weeks/w{W["num"]}.html', x=plain(W['blurb'])[:300]))
         for l in W['lessons']: idx.append(dict(t=l['title'], k=f'Week {W["num"]} lesson', u=f'lessons/{l["id"]}.html', x=plain(l['big'] + ' ' + l['defn'] + ' ' + l['formula'])[:500]))
         for q in W['qs']: idx.append(dict(t=f'W{W["num"]} {q["src"]} Q{q["n"]}: {plain(q["c"])[:70]}', k=f'Week {W["num"]} assignment', u=f'q/{q["slug"]}.html', x=plain(q['q'] + ' ' + q['th'])[:500]))
         for t, d in W['gloss']: idx.append(dict(t=plain(t), k=f'Glossary, week {W["num"]}', u='glossary.html', x=plain(d)[:200]))
-    for u, t in [('formulas.html', 'Formula sheet'), ('flashcards.html', 'Flashcards'), ('adaptive.html', 'Adaptive quiz'), ('mock.html?paper=1', 'Mock Quiz 2 paper 1'), ('mock.html?paper=2', 'Mock Quiz 2 paper 2'), ('mistakes.html', 'Mistake log'), ('lastnight.html', 'Last-night review'), ('pairs.html', 'Confused pairs'), ('plan.html', 'Study plan'), ('lab.html', 'Interactive lab: distributions and CLT')]:
+    for u, t in [('formulas.html', 'Formula sheet'), ('flashcards.html', 'Flashcards'), ('adaptive.html', 'Adaptive quiz'), ('mock.html?paper=1', 'Mock Quiz 2 paper 1'), ('mock.html?paper=2', 'Mock Quiz 2 paper 2'), ('mistakes.html', 'Mistake log'), ('lastnight.html', 'Last-night review'), ('pairs.html', 'Confused pairs'), ('plan.html', 'Study plan'), ('highyield.html', 'High-yield (80/20) path'), ('lab.html', 'Interactive lab: distributions and CLT')]:
         idx.append(dict(t=t, k='Tool', u=u, x=t))
     write('assets/search-index.js', 'window.SQ_INDEX=' + json.dumps(idx, ensure_ascii=False) + ';\n')
     nq = sum(len(W['qs']) for W in WEEKS)
-    print('weeks', len(WEEKS), 'lessons', len(LESSON), 'assignment qs', nq, 'bank', len(BANK), 'flash', len(flash))
+    print('weeks', len(WEEKS), 'lessons', len(LESSON), 'assignment qs', nq, 'bank', len(BANK), 'flash', len(flash), 'high-yield', len(YIELD_IDS), f"({100*YIELD['cover80']:.1f}%)")
 if __name__ == '__main__':
     build()

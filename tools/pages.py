@@ -1,6 +1,8 @@
+from highyield_page import highyield_page
 """Site-wide pages. Called from build.py with its globals."""
 def build_static(G):
     page, write, md, WEEKS, BANK, tool, pairs_table, SUBS = G['page'], G['write'], G['md'], G['WEEKS'], G['BANK'], G['tool'], G['pairs_table'], G['SUBS']
+    YIELD, YIELD_IDS = G['YIELD'], G['YIELD_IDS']
     import json
     nL = sum(len(W['lessons']) for W in WEEKS); nQ = sum(len(W['qs']) for W in WEEKS)
     allpages = [[l['id'], W['num'], 'L'] for W in WEEKS for l in W['lessons']] + [[q['slug'], W['num'], 'Q'] for W in WEEKS for q in W['qs']]
@@ -8,18 +10,19 @@ def build_static(G):
     # ---------- home ----------
     wk = ''.join(f'<a class="tile" href="weeks/w{W["num"]}.html"><small>Week {W["num"]} {"· 70% block" if W["num"] >= 5 else "· 30% block"}</small><b>{W["title"]}</b><small>{len(W["lessons"])} lessons · {len(W["qs"])} solved · {sum(1 for q in BANK if q["w"] == W["num"])} new</small></a>' for W in WEEKS)
     body = f'''<div class="hero"><h1>Stats 2, Quiz 2: from zero to exam-ready</h1><p>Weeks 1 to 8 of IIT Madras <i>Statistics for Data Science II</i>. Weeks 5 to 8 carry about 70% of the marks, so they get the deepest lessons and most practice. Every step is explained. You do not need to know anything to start.</p>
-<p><a class="btn" id="hcontinue" href="lessons/{first}.html">Start lesson 1 →</a> &nbsp; <a class="btn" href="plan.html">See the study plan</a></p></div>
+<p><a class="btn" id="hcontinue" href="lessons/{first}.html">Start lesson 1 →</a> &nbsp; <a class="btn" href="plan.html">See the study plan</a> &nbsp; <a class="btn primary" href="highyield.html">High-yield path</a></p></div>
 <div class="stat" id="hstats"></div>
 <h2 id="journey">Your journey</h2><ol class="journey">
 <li><div><b><a href="how.html">Read "How to use this site"</a></b> (3 min). It explains the study method and why it works.</div></li>
 <li><div><b><a href="plan.html">Pick a study plan</a></b>: 10 days, or a 4-day crash plan.</div></li>
+<li><div><b><a href="highyield.html">Short on time? Take the High-yield path</a></b>. People often say 80% of questions come from 20% of the syllabus. For this quiz, the data say something more honest: you need 17 of the 28 subtopics (about 61%) to cover about 80% of the weighted assignment questions.</div></li>
 <li><div><b>Learn week by week.</b> Each lesson goes: prerequisites, big picture, analogy, definition, tiny example, harder layers, and only then the formula. A quick check follows each part.</div></li>
 <li><div><b>Do the solved assignment questions.</b> Try each one first, then open the 8-step solution.</div></li>
 <li><div><b>Drill new practice questions</b>, then the <a href="adaptive.html">adaptive quiz</a>. It gets harder when you are right and easier when you are wrong, and it lists your weak subtopics.</div></li>
 <li><div><b>Sit both <a href="mock.html?paper=1">timed mock papers</a></b>, fix your <a href="mistakes.html">mistake log</a>, and read the <a href="lastnight.html">last-night review</a>.</div></li></ol>
 <h2 id="weeks">The eight weeks</h2><div class="grid">{wk}</div>
 <h2 id="tools">Tools</h2><div class="grid">
-<a class="tile" href="adaptive.html"><b>Adaptive quiz</b><small>Changes difficulty as you answer and finds your weak spots</small></a><a class="tile" href="mock.html?paper=1"><b>Mock paper 1</b><small>20 questions, 60 minutes, 70/30 weighting</small></a><a class="tile" href="mock.html?paper=2"><b>Mock paper 2</b><small>A second paper with different questions</small></a>
+<a class="tile" href="highyield.html"><b>High-yield (80/20)</b><small>The smallest set of subtopics that covers about 80% of the weighted questions, with a fast-track path and a focused quiz</small></a><a class="tile" href="adaptive.html"><b>Adaptive quiz</b><small>Changes difficulty as you answer and finds your weak spots</small></a><a class="tile" href="mock.html?paper=1"><b>Mock paper 1</b><small>20 questions, 60 minutes, 70/30 weighting</small></a><a class="tile" href="mock.html?paper=2"><b>Mock paper 2</b><small>A second paper with different questions</small></a>
 <a class="tile" href="flashcards.html"><b>Flashcards</b><small>Spaced repetition and CSV export</small></a><a class="tile" href="formulas.html"><b>Formula sheet</b><small>Every formula with symbols explained</small></a><a class="tile" href="lab.html"><b>Interactive lab</b><small>PDF/CDF sliders and a CLT simulation</small></a></div>
 <p class="small muted">Built from the course slides, lecture transcripts and the practice and graded assignments for weeks 1 to 8. Content: {nL} lessons, {nQ} solved assignment questions, {len(BANK)} new practice questions. Your progress stays in this browser (localStorage).</p>'''
     write('index.html', page('Start here', body, 0, active='home', nxt=('how.html', 'How to use this site'), scripts='<script defer src="assets/tools.js"></script><script>window.SQ_PAGE=()=>SQ.tools.home()</script>'))
@@ -47,16 +50,18 @@ def build_static(G):
         ('Day 9', 'Mock day', ['Mock paper 1, timed (60 min) in one sitting', 'Review every wrong answer and its lesson', 'Mistake log: redo open items', 'Flashcards: due cards']),
         ('Day 10', 'Final day', ['Mock paper 2, timed', 'Formula sheet: rewrite it from memory, then compare', 'Last-night review sheet', 'Sleep well. Sleep consolidates memory.']),
     ]
-    crash = [('Crash day 1', 'Weeks 5 and 6', ['Lessons for weeks 5 and 6 (skim the analogies, do every check)', 'Solved GA questions for weeks 5 and 6', 'Practice difficulty 2 and 3 for weeks 5 and 6']),
+    crash = [('Crash day 1', 'Weeks 5 and 6, or the High-yield path', ['Option A: follow the <a href="highyield.html">High-yield fast track</a> (17 lessons, the 80% set) and its focused quiz', 'Option B: lessons for weeks 5 and 6 (skim the analogies, do every check)', 'Solved GA questions for weeks 5 and 6', 'Practice difficulty 2 and 3 for weeks 5 and 6']),
              ('Crash day 2', 'Weeks 7 and 8', ['Lessons for weeks 7 and 8', 'Solved GA questions for weeks 7 and 8', 'Practice difficulty 2 and 3 for weeks 7 and 8']),
              ('Crash day 3', 'Weeks 1 to 4 sweep', ['Cheat sheets for weeks 1 to 4', 'Solved GA questions for weeks 1 to 4 (try first)', 'Adaptive quiz with weeks 1 to 4 ticked, 20 questions']),
              ('Crash day 4', 'Exam rehearsal', ['Mock paper 1 then mock paper 2', 'Mistake log', 'Last-night review'])]
     def plan_html(ds, pre):
         return ''.join(f'<div class="card"><b>{d}: {t}</b><ul style="list-style:none;padding-left:0">' + ''.join(f'<li><label><input type="checkbox" data-plan="{pre}{i}-{j}"> {x}</label></li>' for j, x in enumerate(items)) + '</ul></div>' for i, (d, t, items) in enumerate(ds))
     body = f'''<h1>Day-by-day study plan</h1><p>Your Quiz 2 date was not in the materials, so the plan is by day number. Start on Day 1 and count forward. Ticks are saved in this browser. Weeks 1 to 4 take 2 days (30%). Weeks 5 to 8 take 5 days plus most of the review (70%). Earlier weeks come back in later days on purpose, which is spaced repetition.</p>
+<div class="box tip"><b>Short on time?</b> Start with the <a href="highyield.html">High-yield (80/20) path</a>: the {YIELD["cutoff"]} subtopics that cover about {100*YIELD["cover80"]:.0f}% of the weighted assignment questions, in a sensible order, plus the repeating patterns and a focused quiz. Then, if you can, sweep the rest with the plan below.</div>
 <div class="box note">Daily rhythm (about 2 to 3 hours): 10 min of due flashcards, then lessons, then solved questions (try first), then practice, then 5 min on the mistake log.</div>
 <h2 id="ten">10-day plan</h2>{plan_html(days, 'd')}<h2 id="crash">4-day crash plan (if the quiz is very close)</h2>{plan_html(crash, 'c')}'''
-    write('plan.html', page('Study plan', body, 0, active='plan', prev=('how.html', 'How to use this site'), nxt=(f'weeks/w{WEEKS[0]["num"]}.html', f'Week {WEEKS[0]["num"]} overview'), scripts='<script defer src="assets/tools.js"></script><script>window.SQ_PAGE=()=>SQ.tools.plan()</script>'))
+    write('plan.html', page('Study plan', body, 0, active='plan', prev=('how.html', 'How to use this site'), nxt=('highyield.html', 'High-yield (80/20)'), scripts='<script defer src="assets/tools.js"></script><script>window.SQ_PAGE=()=>SQ.tools.plan()</script>'))
+    write('highyield.html', highyield_page(G))
     # ---------- tools ----------
     wkbox = ''.join(f'<label><input type="checkbox" value="{W["num"]}" checked> W{W["num"]}</label>' for W in WEEKS)
     tool('adaptive.html', 'Adaptive quiz', f'<h1>Adaptive quiz</h1><p>A right answer moves you up a level and a wrong one moves you down. About 70% of questions come from weeks 5 to 8. Questions from your weakest subtopics are picked more often.</p><div class="ctrl" id="adweeks">{wkbox}</div><div class="timer" id="adinfo"></div><div id="adq"></div><h2 id="weak">Your weak subtopics</h2><div id="adweak"></div>', 'adaptive', extra='<script>window.SQ_PAGE=()=>SQ.tools.adaptive()</script>')
