@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joint density: probability as volume · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class=""><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class=""><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class=""><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class=""><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class=""><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details open><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class="current"><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class=""><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class=""><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w6.html">Week 6</a> › Lesson</div><span class="tag b">Week 6</span><span class="tag hi">High weight</span><span class="tag">~35 min</span>
+<h1>Joint density: probability as volume</h1>
+<p class="muted">What \(f_{XY}(x,y)\) means, how to find the constant \(k\), and how to compute the probability of a region (including the 2D uniform shortcut).</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>One-variable density</b><p>\(\Pr(a\lt X\lt b)=\int_a^bf_X(x)\,dx\): probability is area under a curve, and the total area is 1.</p></div><div class="card"><b>Double integrals</b><p>\(\int_c^d\int_a^b g(x,y)\,dx\,dy\): do the inner integral first, treating the outer variable as a constant, then integrate the result.</p></div><div class="card"><b>Regions from inequalities</b><p>\(x+y\lt1\) is the part of the plane below the line \(y=1-x\). \(0\le y\le x\) is the triangle under the diagonal.</p></div><div class="card"><b>Area of a triangle</b><p>\(\tfrac12\times\text{base}\times\text{height}\). The triangle \(x+y\lt4\), \(x,y\gt0\) has area \(\tfrac12\cdot4\cdot4=8\).</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>With one continuous variable, probability was <strong>area under a curve</strong>. With two, \((X,Y)\) lands somewhere in the plane, and the joint density \(f_{XY}(x,y)\) is a <strong>surface</strong> above the plane. The probability that \((X,Y)\) lands in a region \(A\) is the <strong>volume</strong> under the surface above \(A\).</p>
+<p>Two rules: the surface is never negative, and the total volume is 1. Everything else (marginals, independence, conditionals) follows from these.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;For a joint density, the probability of a region is&quot;, &quot;o&quot;: [&quot;always \\(\\le f_{XY}\\)&quot;, &quot;the volume under the surface above the region&quot;, &quot;the value of \\(f_{XY}\\) at the centre of the region&quot;, &quot;the area of the region&quot;], &quot;a&quot;: 1, &quot;e&quot;: &quot;Volume. Area works only when the density is flat (uniform), and then you divide by the total area.&quot;, &quot;id&quot;: &quot;w6-joint-big&quot;, &quot;sub&quot;: &quot;w6-joint&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-joint.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>Spread 1 kg of sand on a table. The height of the sand at each point is the joint density. The probability of a region is how much sand sits on that region. If the sand is spread <strong>perfectly flat</strong> (uniform), the amount on a region is just its area as a fraction of the total area.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>A joint density is a function \(f_{XY}(x,y)\ge0\) with \(\iint f_{XY}\,dx\,dy=1\), such that \(\Pr((X,Y)\in A)=\iint_Af_{XY}\,dx\,dy\) for every region \(A\).</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>\(f_{XY}(x,y)=1\) on the unit square \([0,1]\times[0,1]\). The volume is \(1\times\text{area }1=1\) ✓.</p>
+<p>\(\Pr(X\lt\tfrac12,\ Y\lt\tfrac12)\): this region is a \(\tfrac12\times\tfrac12\) square, so the volume is \(1\cdot\tfrac14=\tfrac14\).</p>
+<p>\(\Pr(X+Y\lt1)\): a triangle of area \(\tfrac12\), so the probability is \(\tfrac12\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;Uniform on the unit square. \\(\\Pr(Y\\gt X)\\)?&quot;, &quot;a&quot;: 0.5, &quot;e&quot;: &quot;The diagonal splits the square into two equal triangles: \\(\\tfrac12\\).&quot;, &quot;id&quot;: &quot;w6-joint-tiny&quot;, &quot;sub&quot;: &quot;w6-joint&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-joint.html&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: find the constant</h2><p>\(f_{XY}=kxy\) on \(0\lt x\lt4,\ 0\lt y\lt1\). On a rectangle a product splits: $$\int_0^1\int_0^4kxy\,dx\,dy=k\Big(\int_0^4x\,dx\Big)\Big(\int_0^1y\,dy\Big)=k\cdot8\cdot\tfrac12=4k=1\ \Rightarrow\ k=\tfrac14.$$ On a triangle the inner limit depends on the outer variable. For \(cxy\) on \(0\le y\le x\le2\): $$c\int_0^2x\Big(\int_0^xy\,dy\Big)dx=c\int_0^2\frac{x^3}{2}dx=2c=1\Rightarrow c=\tfrac12.$$</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(f_{XY}=k(x+y)\\) on \\([0,2]\\times[0,2]\\). Find \\(k\\).&quot;, &quot;a&quot;: 0.125, &quot;tol&quot;: 0.001, &quot;e&quot;: &quot;\\(\\iint(x+y)=\\int_0^2(2x+2)dx=4+4=8\\), so \\(k=\\tfrac18\\).&quot;, &quot;id&quot;: &quot;w6-joint-L1&quot;, &quot;sub&quot;: &quot;w6-joint&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-joint.html&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: 2D uniform: probability is an area ratio</h2><p>\((X,Y)\) uniform on \(D=\{x+y\lt4,\ x,y\gt0\}\) (area 8). Then \(\Pr(2X+Y\le2)\) is the triangle with corners \((0,0),(1,0),(0,2)\), area 1, so \(\Pr=\tfrac18\) and \(\Pr(2X+Y\gt2)=\tfrac78\).</p>
+<p>Symmetry also helps: uniform on a disk centred on the line \(y=x\) gives \(\Pr(X\ge Y)=\tfrac12\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;Uniform on \\([0,5]\\times[0,2]\\). \\(\\Pr(X+Y\\lt4)\\)?&quot;, &quot;a&quot;: 0.6, &quot;e&quot;: &quot;Area where \\(x\\lt4-y\\): \\(\\int_0^2(4-y)dy=6\\). Divide by 10: \\(0.6\\).&quot;, &quot;id&quot;: &quot;w6-joint-L2&quot;, &quot;sub&quot;: &quot;w6-joint&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-joint.html&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: non-uniform density over a triangle</h2><p>\(f_{XY}=x+y\) on the unit square. \(\Pr(X+Y\lt1)\): $$\int_0^1\int_0^{1-y}(x+y)\,dx\,dy=\int_0^1\frac{1-y^2}{2}dy=\frac13.$$ The triangle is half the square, but the density is low there, so the probability is only \(\tfrac13\). For a non-uniform density you <strong>must integrate</strong>.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(f_{XY}=4xy\\) on the unit square. \\(\\Pr(X\\lt\\tfrac12,\\ Y\\lt\\tfrac12)\\)?&quot;, &quot;a&quot;: 0.0625, &quot;tol&quot;: 0.001, &quot;e&quot;: &quot;It factors: \\(\\Big(\\int_0^{1/2}2x\\,dx\\Big)^2=\\big(\\tfrac14\\big)^2=\\tfrac1{16}\\).&quot;, &quot;id&quot;: &quot;w6-joint-L3&quot;, &quot;sub&quot;: &quot;w6-joint&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-joint.html&quot;}"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$\iint_{\mathbb{R}^2}f_{XY}(x,y)\,dx\,dy=1,\qquad \Pr\big((X,Y)\in A\big)=\iint_Af_{XY}(x,y)\,dx\,dy,\qquad \text{uniform: }\Pr(A)=\frac{\lvert A\cap D\rvert}{\lvert D\rvert}$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(f_{XY}(x,y)\)</td><td>joint density: height of the surface at \((x,y)\)</td></tr><tr><td>\(A\)</td><td>the event, as a region of the plane</td></tr><tr><td>\(D\)</td><td>the support (where the density is positive)</td></tr><tr><td>\(\lvert D\rvert\)</td><td>area of \(D\)</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;\\(f_{XY}=2\\) on the triangle \\(0\\le y\\le x\\le1\\). Is it valid?&quot;, &quot;o&quot;: [&quot;No: 2 is bigger than 1&quot;, &quot;Only if \\(x=y\\)&quot;, &quot;No: it is not a product&quot;, &quot;Yes: area \\(\\tfrac12\\) times height 2 is 1&quot;], &quot;a&quot;: 3, &quot;e&quot;: &quot;Densities can exceed 1. Only the total volume must be 1.&quot;, &quot;id&quot;: &quot;w6-joint-formula&quot;, &quot;sub&quot;: &quot;w6-joint&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-joint.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p>Treating a non-uniform density as uniform (using area ratios). Only flat densities allow area ratios.</p></div><div class="box trap"><p>Wrong limits on a triangle: write the support as inequalities first, e.g. \(0\le y\le x\le2\).</p></div><div class="box trap"><p>Answering the complement. Re-read \(\gt\) versus \(\le\) before the final step.</p></div><div class="box trap"><p>Forgetting to normalise when there is a \(k\).</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>Joint density = surface; probability = volume.</li><li>Normalise: total volume 1.</li><li>Uniform: area ratio. Otherwise: integrate with limits from the drawing.</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Draw, Bound, Integrate'</strong> (DBI): draw the support and the event, write the bounds, then integrate.</p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>\((X,Y)\sim\operatorname{Uniform}(D)\) where \(D=\{y\le2x,\ 0\lt x\lt1\}\cup[1,2]\times[0,2]\). Find the area of \(D\) and \(\Pr(X\lt1)\).</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>The triangle part has area \(\tfrac12\cdot1\cdot2=1\) and the square part has area 2, so \(\lvert D\rvert=3\) and \(f_{XY}=\tfrac13\).</p>
+<p>\(\Pr(X\lt1)=\tfrac{1}{3}\) (the triangle's share).</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w5-pa-4.html">Week 5 PA Q4</a>: Normalising a joint density.</li><li><a href="../q/w5-pa-5.html">Week 5 PA Q5</a>: 2D uniform: probability = area ratio.</li><li><a href="../q/w5-pa-6.html">Week 5 PA Q6</a>: Probability over a triangular region with a non-uniform joint density.</li><li><a href="../q/w6-pa-1.html">Week 6 PA Q1</a>: Normalising a joint density.</li><li><a href="../q/w6-pa-2.html">Week 6 PA Q2</a>: 2D uniform: probability = area ratio.</li><li><a href="../q/w6-pa-3.html">Week 6 PA Q3</a>: Probability over a triangular region with a non-uniform joint density.</li><li><a href="../q/w6-ga-2.html">Week 6 GA Q2</a>: Symmetry of a 2D uniform distribution.</li><li><a href="../q/w6-ga-4.html">Week 6 GA Q4</a>: Region probabilities on a triangle, and independence.</li><li><a href="../q/w6-ga-12.html">Week 6 GA Q12</a>: Normalisation on a rectangle.</li><li><a href="../q/w6-ga-14a.html">Week 6 GA Q14(a)</a>: Normalisation.</li><li><a href="../q/w6-ga-16i.html">Week 6 GA Q16(i)</a>: Density and support of a triangular uniform.</li><li><a href="../q/w6-ga-18i.html">Week 6 GA Q18(i)</a>: Normalisation with the constant in the denominator.</li><li><a href="../q/w6-ga-19i.html">Week 6 GA Q19(i)</a>: Uniform density on a rectangle.</li><li><a href="../q/w6-ga-19ii.html">Week 6 GA Q19(ii)</a>: Area ratio with a sloped boundary.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w6-joint">Mark as done</button> <a class="btn" href="../practice/w6.html?sub=w6-joint">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../weeks/w6.html"><small>← Previous</small>Week 6 overview</a><a class="next" href="../lessons/w6-marginal.html"><small>Next →</small>Marginal densities and independence</a></nav></main><aside class="toc"></aside></div></body></html>

@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Functions of a continuous random variable: the PDF of a transformed variable · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script><script defer src="../assets/widgets.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class=""><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class=""><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class=""><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class=""><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details open><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class="current"><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class=""><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class=""><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class=""><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w5.html">Week 5</a> › Lesson</div><span class="tag b">Week 5</span><span class="tag hi">High weight</span><span class="tag">~35 min</span>
+<h1>Functions of a continuous random variable: the PDF of a transformed variable</h1>
+<p class="muted">From the density of \(X\) to the density of \(Y=g(X)\): the CDF method, the monotone formula, and the normal shortcut.</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Density (PDF)</b><p>For a continuous random variable, probability is <b>area</b> under its density \(f_X\): \(\Pr(a\lt X\lt b)=\int_a^b f_X(x)\,dx\). The density value itself is not a probability. It can be bigger than 1.</p></div><div class="card"><b>CDF</b><p>\(F_X(x)=\Pr(X\le x)\). The density is its derivative: \(f_X(x)=F_X'(x)\).</p></div><div class="card"><b>Inverse function</b><p>If \(y=g(x)=3x+2\), then \(x=g^{-1}(y)=\tfrac{y-2}{3}\). You undo the steps in reverse order.</p></div><div class="card"><b>Chain rule</b><p>\(\tfrac{d}{dy}F(h(y))=f(h(y))\,h'(y)\). You need this to differentiate a CDF of a transformed variable.</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>You know how \(X\) behaves (its density). You build a new quantity \(Y=g(X)\), for example a cost from a delivery time or a temperature in °F from °C. What is the density of \(Y\)?</p>
+<p>There is one safe, general method: <strong>go through the CDF.</strong> Find \(F_Y(y)=\Pr(g(X)\le y)\) by turning the event into an event about \(X\), then differentiate. When \(g\) is strictly increasing or decreasing (monotone) and differentiable, this always produces one ready-made formula.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;Which method works for &lt;b&gt;any&lt;/b&gt; function \\(g\\), monotone or not?&quot;, &quot;o&quot;: [&quot;Find \\(F_Y(y)=\\Pr(g(X)\\le y)\\), then differentiate&quot;, &quot;Use \\(f_Y(y)=f_X(g^{-1}(y))\\)&quot;, &quot;Replace \\(x\\) by \\(y\\) in \\(f_X\\)&quot;, &quot;Use \\(f_Y(y)=g(f_X(y))\\)&quot;], &quot;a&quot;: 0, &quot;e&quot;: &quot;The CDF method is general. The monotone formula is a special case of it.&quot;, &quot;id&quot;: &quot;w5-transform-big&quot;, &quot;sub&quot;: &quot;w5-transform&quot;, &quot;w&quot;: 5, &quot;href&quot;: &quot;lessons/w5-transform.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>Spread a fixed amount of sand (total probability 1) along a rubber ruler. Now stretch the ruler by a factor of 3. The same sand covers 3 times the length, so it is <strong>3 times thinner</strong> everywhere. The density divides by the stretch factor \(\lvert g'\rvert\). Squeeze the ruler and the sand piles up taller.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>For a strictly monotone, differentiable \(g\), the random variable \(Y=g(X)\) has density \(f_Y(y)=f_X(g^{-1}(y))\,/\,\lvert g'(g^{-1}(y))\rvert\) for \(y\) in the image of the support of \(X\), and 0 elsewhere.</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>\(X\sim\operatorname{Uniform}[0,1]\) and \(Y=2X\).</p>
+<p><strong>CDF method.</strong> For \(0\le y\le2\): \(F_Y(y)=\Pr(2X\le y)=\Pr(X\le \tfrac y2)=\tfrac y2\). Differentiate: \(f_Y(y)=\tfrac12\) on \([0,2]\).</p>
+<p><strong>Formula.</strong> \(g(x)=2x\), \(g^{-1}(y)=\tfrac y2\), \(g'=2\). So \(f_Y(y)=\tfrac{1}{2}f_X(\tfrac y2)=\tfrac12\) for \(0\le y\le 2\). Same answer: twice as wide, half as tall.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X\\sim\\operatorname{Uniform}[0,1]\\), \\(Y=4X+1\\). What is the (constant) value of \\(f_Y(y)\\) on its support?&quot;, &quot;a&quot;: 0.25, &quot;e&quot;: &quot;Support \\([1,5]\\), length 4, so the height is \\(\\tfrac14\\). Formula: \\(\\tfrac{1}{\\lvert 4\\rvert}\\cdot1\\).&quot;, &quot;id&quot;: &quot;w5-transform-tiny&quot;, &quot;sub&quot;: &quot;w5-transform&quot;, &quot;w&quot;: 5, &quot;href&quot;: &quot;lessons/w5-transform.html&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: a linear map with a non-flat density</h2><p>\(f_X(x)=\tfrac{x^2}{81}\) on \(-6\lt x\lt3\), and \(Y=\tfrac13(12-X)\).</p>
+<p>1. <strong>New support.</strong> \(x=-6\Rightarrow y=6\) and \(x=3\Rightarrow y=3\). So \(3\lt y\lt6\). The map is decreasing, so the ends swap. 2. <strong>Invert.</strong> \(x=12-3y\). 3. <strong>Stretch.</strong> \(g'(x)=-\tfrac13\), so \(\lvert g'\rvert=\tfrac13\) and we multiply by 3.</p>
+<div class="dm">$$f_Y(y)=3\cdot\frac{(12-3y)^2}{81}=\frac{(12-3y)^2}{27},\qquad 3\lt y\lt6.$$</div><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;\\(X\\) has support \\((0,2)\\) and \\(Y=5-2X\\). What is the support of \\(Y\\)?&quot;, &quot;o&quot;: [&quot;\\((1,5)\\)&quot;, &quot;\\((-1,5)\\)&quot;, &quot;\\((5,9)\\)&quot;, &quot;\\((0,2)\\)&quot;], &quot;a&quot;: 0, &quot;e&quot;: &quot;\\(x=0\\mapsto5\\) and \\(x=2\\mapsto1\\). The map is decreasing, so the ends swap: \\((1,5)\\).&quot;, &quot;id&quot;: &quot;w5-transform-L1&quot;, &quot;sub&quot;: &quot;w5-transform&quot;, &quot;w&quot;: 5, &quot;href&quot;: &quot;lessons/w5-transform.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: a non-linear monotone map</h2><p>\(f_X(x)=3(1-x)^2\) on \((0,1)\), and \(Y=(1-X)^3\). Then \(g'(x)=-3(1-x)^2\). This is exactly \(-f_X(x)\), so $$f_Y(y)=\frac{f_X(x)}{\lvert g'(x)\rvert}=\frac{3(1-x)^2}{3(1-x)^2}=1,\qquad 0\lt y\lt1.$$ \(Y\) is \(\operatorname{Uniform}(0,1)\). In fact, plugging a variable into its own CDF (here \(1-F_X\)) always gives a uniform.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;\\(X\\sim\\operatorname{Uniform}(0,1)\\), \\(Y=X^3\\). What is \\(f_Y(y)\\) on \\((0,1)\\)?&quot;, &quot;o&quot;: [&quot;\\(1\\)&quot;, &quot;\\(\\tfrac13y^{-2/3}\\)&quot;, &quot;\\(3y^2\\)&quot;, &quot;\\(y^{1/3}\\)&quot;], &quot;a&quot;: 1, &quot;e&quot;: &quot;\\(x=y^{1/3}\\) and \\(g&#x27;(x)=3x^2=3y^{2/3}\\). So \\(f_Y=\\tfrac{1}{3y^{2/3}}\\). Option C multiplied by \\(g&#x27;\\) instead of dividing.&quot;, &quot;id&quot;: &quot;w5-transform-L2&quot;, &quot;sub&quot;: &quot;w5-transform&quot;, &quot;w&quot;: 5, &quot;href&quot;: &quot;lessons/w5-transform.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: logs, and the normal shortcut</h2><p><strong>Log.</strong> \(X\sim\operatorname{Uniform}[0,1]\) and \(Y=-\ln X\) (decreasing). Support \((0,\infty)\). \(x=e^{-y}\), \(\lvert dx/dy\rvert=e^{-y}\), so \(f_Y(y)=1\cdot e^{-y}\): this is \(\operatorname{Exp}(1)\).</p>
+<p><strong>Normal shortcut.</strong> If \(X\sim\operatorname{Normal}(\mu,\sigma^2)\) then \(aX+b\sim\operatorname{Normal}(a\mu+b,a^2\sigma^2)\). Example: \(X\sim\operatorname{Normal}(3,4)\), \(Y=2X+9\Rightarrow Y\sim\operatorname{Normal}(15,16)\), so $$f_Y(y)=\frac{1}{\sqrt{32\pi}}e^{-(y-15)^2/32}.$$ (\(\sqrt{2\pi\cdot16}=\sqrt{32\pi}\) and \(2\sigma^2=32\).)</p>
+<p><strong>Not monotone?</strong> For \(Y=X^2\), use the CDF: \(F_Y(y)=\Pr(-\sqrt y\le X\le\sqrt y)\), then differentiate.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;\\(X\\sim\\operatorname{Normal}(1,9)\\). Distribution of \\(Y=-2X+3\\)?&quot;, &quot;o&quot;: [&quot;\\(\\operatorname{Normal}(1,18)\\)&quot;, &quot;\\(\\operatorname{Normal}(1,36)\\)&quot;, &quot;\\(\\operatorname{Normal}(5,36)\\)&quot;, &quot;\\(\\operatorname{Normal}(1,-18)\\)&quot;], &quot;a&quot;: 1, &quot;e&quot;: &quot;Mean \\(-2\\cdot1+3=1\\). Variance \\((-2)^2\\cdot9=36\\). A variance is never negative (D).&quot;, &quot;id&quot;: &quot;w5-transform-L3&quot;, &quot;sub&quot;: &quot;w5-transform&quot;, &quot;w&quot;: 5, &quot;href&quot;: &quot;lessons/w5-transform.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<div class="card" data-widget="dist"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$f_Y(y)=\frac{1}{\lvert g'(g^{-1}(y))\rvert}\,f_X\big(g^{-1}(y)\big)\quad\text{for }y\in g(S_X),\qquad\text{linear case: } f_Y(y)=\frac1{\lvert a\rvert}f_X\!\Big(\frac{y-b}{a}\Big)$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(g\)</td><td>the function applied to \(X\); must be strictly monotone and differentiable for the formula</td></tr><tr><td>\(g^{-1}(y)\)</td><td>the \(x\) that maps to \(y\)</td></tr><tr><td>\(\lvert g'(\cdot)\rvert\)</td><td>stretch factor; the absolute value handles decreasing \(g\)</td></tr><tr><td>\(S_X\)</td><td>support of \(X\); \(g(S_X)\) is the new support</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(f_X(x)=2x\\) on \\((0,1)\\) and \\(Y=3X+2\\). Find \\(f_Y(3.5)\\).&quot;, &quot;a&quot;: 0.3333333333333333, &quot;tol&quot;: 0.005, &quot;e&quot;: &quot;\\(x=\\tfrac{3.5-2}{3}=0.5\\). \\(f_Y=\\tfrac13\\cdot2(0.5)=\\tfrac13\\approx0.333\\).&quot;, &quot;id&quot;: &quot;w5-transform-formula&quot;, &quot;sub&quot;: &quot;w5-transform&quot;, &quot;w&quot;: 5, &quot;href&quot;: &quot;lessons/w5-transform.html&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p><strong>Multiplying by \(g'\) instead of dividing.</strong> Stretching makes the density thinner, so you divide.</p></div><div class="box trap"><p><strong>Dropping the absolute value</strong> when \(g\) is decreasing gives a negative density, which is impossible.</p></div><div class="box trap"><p><strong>Forgetting the new support.</strong> The options often differ only in the support, as in GA Q4 (\(3\lt y\lt 6\) versus \(-6\lt y\lt3\)).</p></div><div class="box trap"><p><strong>Normal with variance.</strong> \(aX+b\) has variance \(a^2\sigma^2\), not \(a\sigma^2\). The PDF needs \(2a^2\sigma^2\) in the exponent's denominator.</p></div><div class="box trap"><p><strong>Using the formula for non-monotone \(g\)</strong> such as \(X^2\) on \((-1,1)\). Use the CDF and add both branches.</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>Support → invert → divide by \(\lvert g'\rvert\).</li><li>Linear: \(f_Y(y)=\tfrac1{\lvert a\rvert}f_X(\tfrac{y-b}{a})\). For a normal, just update the mean and variance.</li><li>If in doubt, use the CDF: \(F_Y(y)=\Pr(g(X)\le y)\) and differentiate.</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Sand on a rubber ruler'</strong>: stretch by \(\lvert g'\rvert\), so the density is divided by \(\lvert g'\rvert\). Say: 'Support, Swap, Stretch.'</p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>\(f_X(x)=ax+\tfrac1{10}\) on \(1\le x\le2\). Find \(a\), then the PDF of \(Y=3X+2\) and \(\mathbb{E}[Y]\).</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>Normalise: \(\int_1^2(ax+\tfrac1{10})dx=\tfrac32a+\tfrac1{10}=1\Rightarrow a=\tfrac35\).</p>
+<p>\(x=\tfrac{y-2}{3}\) and \(\lvert g'\rvert=3\): $$f_Y(y)=\frac13\Big(\frac35\cdot\frac{y-2}{3}+\frac1{10}\Big)=\frac{2y-3}{30},\quad 5\le y\le 8.$$ \(\mathbb{E}[Y]=\int_5^8 y\,\tfrac{2y-3}{30}\,dy=\tfrac{1197}{180}=6.65\). Check: \(\mathbb{E}[X]=\int_1^2x(\tfrac35x+\tfrac1{10})dx=\tfrac{7}{5}+\tfrac{3}{20}=1.55\), and \(3(1.55)+2=6.65\). ✓</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w5-ga-3.html">Week 5 GA Q3</a>: Monotone transformation.</li><li><a href="../q/w5-ga-4.html">Week 5 GA Q4</a>: Linear transformation with a change of support.</li><li><a href="../q/w5-ga-7.html">Week 5 GA Q7</a>: Affine transformation of a normal.</li><li><a href="../q/w5-ga-11i.html">Week 5 GA Q11(i)</a>: Log transform of a uniform gives an exponential.</li><li><a href="../q/w5-ga-13a.html">Week 5 GA Q13(a)</a>: Normalise, then transform linearly.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w5-transform">Mark as done</button> <a class="btn" href="../practice/w5.html?sub=w5-transform">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../lessons/w5-mixed.html"><small>← Previous</small>One discrete, one continuous: mixtures and Bayes with densities</a><a class="next" href="../lessons/w5-expect.html"><small>Next →</small>Expected value and variance of a continuous random variable</a></nav></main><aside class="toc"></aside></div></body></html>

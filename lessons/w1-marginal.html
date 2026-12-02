@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marginal PMF: add across the table · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details open><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class="current"><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class=""><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class=""><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class=""><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class=""><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class=""><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class=""><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class=""><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w1.html">Week 1</a> › Lesson</div><span class="tag b">Week 1</span><span class="tag">~25 min</span>
+<h1>Marginal PMF: add across the table</h1>
+<p class="muted">Get the PMF of one variable out of a joint PMF by adding, whether the joint is a table, a formula with an infinite sum, or a table with three variables.</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Random variable and PMF</b><p>A random variable is a number produced by a random experiment (for example, the number of heads in 3 tosses). \(X=2\) is the event 'the number came out as 2'. Its PMF lists \(\Pr(X=x)\) for every value \(x\), and the list adds up to 1.</p></div><div class="card"><b>Reading a table</b><p>In the course layout \(X\) values run across the top and \(Y\) values down the side. A column is one value of \(X\), a row is one value of \(Y\).</p></div><div class="card"><b>Geometric series</b><p>For \(0\lt p\lt1\): \(1+p+p^2+\cdots=\dfrac1{1-p}\). It lets an infinite sum collapse to one term.</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>You often want the PMF of <strong>just one</strong> of the variables, forgetting the other. Add up the joint PMF over everything the other variable can be. The totals land in the <strong>margin</strong> of the table, which is where the name comes from.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;To get \\(f_X(2)\\) from a joint table you&quot;, &quot;o&quot;: [&quot;add all cells in the row \\(Y=2\\)&quot;, &quot;divide a cell by \\(f_Y(2)\\)&quot;, &quot;add all cells in the column \\(X=2\\)&quot;, &quot;take the largest cell in the table&quot;], &quot;a&quot;: 2, &quot;e&quot;: &quot;Fix \\(x=2\\) and add over every \\(y\\).&quot;, &quot;id&quot;: &quot;w1-marginal-big&quot;, &quot;sub&quot;: &quot;w1-marginal&quot;, &quot;w&quot;: 1, &quot;href&quot;: &quot;lessons/w1-marginal.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>On a mark sheet, the 'total' column at the end of each row and the 'total' row at the bottom are the marginals. They tell you about one subject, or one student, alone.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>\(f_X(x)=\sum_yf_{XY}(x,y)\) (add down the column of \(x\)) and \(f_Y(y)=\sum_xf_{XY}(x,y)\) (add along the row of \(y\)).</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>For the two-toss table of the last lesson, add each column and each row and write the totals in the margins: $$\begin{array}{c|cc|c} \scriptstyle Y\,\backslash\,X & 0 & 1 & f_{Y} \\ \hline 0 & \tfrac{1}{4} & 0 & \tfrac{1}{4} \\ 1 & \tfrac{1}{4} & \tfrac{1}{4} & \tfrac{1}{2} \\ 2 & 0 & \tfrac{1}{4} & \tfrac{1}{4} \\ \hline f_{X} & \tfrac{1}{2} & \tfrac{1}{2} & 1 \end{array}$$ So \(X\) is \(\operatorname{Uniform}\{0,1\}\) (a fair first toss) and \(Y\) takes the values 0, 1, 2 with chances \(\tfrac14,\tfrac12,\tfrac14\): a \(\operatorname{Binomial}(2,\tfrac12)\) ✓. The margins add to 1 as well.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;In the two-toss table, find \\(f_Y(1)\\).&quot;, &quot;a&quot;: 0.5, &quot;tol&quot;: 0.005, &quot;e&quot;: &quot;Row \\(Y=1\\): \\(\\tfrac14+\\tfrac14=0.5\\).&quot;, &quot;id&quot;: &quot;w1-marginal-tiny&quot;, &quot;sub&quot;: &quot;w1-marginal&quot;, &quot;w&quot;: 1, &quot;href&quot;: &quot;lessons/w1-marginal.html&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: marginal from a formula with an infinite sum</h2><p>\(f_{X_1X_2X_3}(x_1,x_2,x_3)=(1-p_1)(1-p_2)(1-p_3)\,p_1^{x_1}p_2^{x_2}p_3^{x_3}\) for \(x_i\ge0\). To get \(f_{X_1X_2}\), sum out \(x_3\): $$\sum_{x_3\ge0}(1-p_3)p_3^{x_3}=(1-p_3)\cdot\frac{1}{1-p_3}=1,$$ so \(f_{X_1X_2}(x_1,x_2)=(1-p_1)(1-p_2)\,p_1^{x_1}p_2^{x_2}\). Sum out \(x_1\) as well to get \(f_{X_2}(x_2)=(1-p_2)\,p_2^{x_2}\). The joint is a product of three one-variable PMFs, so the three variables are independent (next week).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;With \\(f_{X_1X_2X_3}=(1-p_1)(1-p_2)(1-p_3)p_1^{x_1}p_2^{x_2}p_3^{x_3}\\), the sum over \\(x_3\\ge0\\) of \\((1-p_3)p_3^{x_3}\\) equals&quot;, &quot;o&quot;: [&quot;\\(1-p_3\\)&quot;, &quot;1&quot;, &quot;\\(\\tfrac1{1-p_3}\\)&quot;, &quot;\\(p_3\\)&quot;], &quot;a&quot;: 1, &quot;e&quot;: &quot;It adds a whole geometric PMF, so it is 1. That is why \\(f_{X_1X_2}\\) just drops the \\(x_3\\) factor.&quot;, &quot;id&quot;: &quot;w1-marginal-L1&quot;, &quot;sub&quot;: &quot;w1-marginal&quot;, &quot;w&quot;: 1, &quot;href&quot;: &quot;lessons/w1-marginal.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: marginal from a pattern: count points per column</h2><p>\(X,Y\) uniform on the integer pairs with \(-1\le y\le1\) and \(-2\le x+y\le2\). That is \(3\times5=15\) points, each of chance \(\tfrac1{15}\). For each \(x\) count how many \(y\in\{-1,0,1\}\) fit: $$f_X(x)=\frac{\#\{y:\ -2\le x+y\le2\}}{15}=\begin{cases}\tfrac1{15},&x=\pm3\\[2pt]\tfrac2{15},&x=\pm2\\[2pt]\tfrac3{15},&x\in\{-1,0,1\}\end{cases}$$ and \(f_Y(y)=\tfrac5{15}=\tfrac13\) for each \(y\in\{-1,0,1\}\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;In the integer-pair example, find \\(f_X(0)\\) (3 decimals).&quot;, &quot;a&quot;: 0.2, &quot;tol&quot;: 0.002, &quot;e&quot;: &quot;For \\(x=0\\): \\(y\\in\\{-1,0,1\\}\\) all fit, 3 points: \\(\\tfrac3{15}=0.2\\).&quot;, &quot;id&quot;: &quot;w1-marginal-L2&quot;, &quot;sub&quot;: &quot;w1-marginal&quot;, &quot;w&quot;: 1, &quot;href&quot;: &quot;lessons/w1-marginal.html&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: three variables: sum out the ones you do not want</h2><p>Roll a fair die 5 times. \(X\) counts 1s, \(Y\) counts 6s. The joint is a multinomial: $$f_{XY}(x,y)=\frac{5!}{x!\,y!\,(5-x-y)!}\Big(\tfrac16\Big)^x\Big(\tfrac16\Big)^y\Big(\tfrac46\Big)^{5-x-y}.$$ For example \(f_{XY}(1,1)=\tfrac{5!}{1!1!3!}\cdot\tfrac1{36}\cdot\big(\tfrac23\big)^3=\tfrac{20}{36}\cdot\tfrac{8}{27}=\tfrac{40}{243}\approx0.1646\). The marginal of \(X\) alone is \(\operatorname{Binomial}(5,\tfrac16)\): a 1 or not a 1.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;Five rolls of a fair die. What is \\(\\Pr(X=1)\\) for the number of 1s (4 decimals)?&quot;, &quot;a&quot;: 0.4018775720164609, &quot;tol&quot;: 0.001, &quot;e&quot;: &quot;Binomial: \\(5\\cdot\\tfrac16\\cdot(\\tfrac56)^4=\\tfrac{3125}{7776}\\approx0.4019\\).&quot;, &quot;id&quot;: &quot;w1-marginal-L3&quot;, &quot;sub&quot;: &quot;w1-marginal&quot;, &quot;w&quot;: 1, &quot;href&quot;: &quot;lessons/w1-marginal.html&quot;}"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$f_X(x)=\sum_{y}f_{XY}(x,y),\qquad f_Y(y)=\sum_{x}f_{XY}(x,y),\qquad f_{X_1X_2}(x_1,x_2)=\sum_{x_3}f_{X_1X_2X_3}(x_1,x_2,x_3)$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(\sum_y\)</td><td>add over every possible value of \(y\)</td></tr><tr><td>\(f_X\)</td><td>marginal PMF of \(X\): written in the bottom margin</td></tr><tr><td>\(f_Y\)</td><td>marginal PMF of \(Y\): written in the right margin</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;Which sum gives \\(f_Y(1)\\)?&quot;, &quot;o&quot;: [&quot;\\(f_{XY}(1,1)\\)&quot;, &quot;\\(\\sum_x\\sum_yf_{XY}(x,y)\\)&quot;, &quot;\\(\\sum_xf_{XY}(x,1)\\)&quot;, &quot;\\(\\sum_yf_{XY}(1,y)\\)&quot;], &quot;a&quot;: 2, &quot;e&quot;: &quot;Fix \\(y=1\\), add over \\(x\\).&quot;, &quot;id&quot;: &quot;w1-marginal-formula&quot;, &quot;sub&quot;: &quot;w1-marginal&quot;, &quot;w&quot;: 1, &quot;href&quot;: &quot;lessons/w1-marginal.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p>Adding along the wrong direction, so you get the other variable's marginal.</p></div><div class="box trap"><p>Skipping a cell because it looks empty. Zero cells are fine to add, but every cell in the column or row must be included.</p></div><div class="box trap"><p>Stopping an infinite sum early: use the geometric series.</p></div><div class="box trap"><p>Using a marginal of three variables without summing over <b>all</b> values of the other variables.</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>Marginal = add the joint over the other variable(s).</li><li>Margins of a table are its row and column totals.</li><li>A marginal PMF must add up to 1 itself.</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Squash the table onto one axis.'</strong></p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>\(f_{XY}\) is uniform on the 6 pairs \((x,y)\) with \(x\in\{1,2,3\}\) and \(y\in\{1,2\}\) except that the pair \((3,2)\) is removed (5 equally likely pairs). Find \(f_X(x)\) and \(f_Y(y)\).</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>Each pair has chance \(\tfrac15\). Column counts: \(x=1\): 2 pairs, \(x=2\): 2 pairs, \(x=3\): 1 pair. So \(f_X=\tfrac25,\tfrac25,\tfrac15\). Row counts: \(y=1\): 3 pairs, \(y=2\): 2 pairs. So \(f_Y=\tfrac35,\tfrac25\).</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w1-pa-8i.html">Week 1 PA Q8(i)</a>: Marginal of two variables out of three: sum out the third.</li><li><a href="../q/w1-pa-8ii.html">Week 1 PA Q8(ii)</a>: One-variable marginal: sum out two variables.</li><li><a href="../q/w1-pa-8iii.html">Week 1 PA Q8(iii)</a>: Marginal of a non-adjacent pair, then evaluate.</li><li><a href="../q/w1-pa-9ii.html">Week 1 PA Q9(ii)</a>: The marginal of the first toss.</li><li><a href="../q/w1-ga-11.html">Week 1 GA Q11</a>: A joint PMF cell of three outcome types (multinomial counting).</li><li><a href="../q/w1-ga-12i.html">Week 1 GA Q12(i)</a>: A marginal PMF of a uniform distribution over a pattern of integer points: count points per column.</li><li><a href="../q/w1-ga-12ii.html">Week 1 GA Q12(ii)</a>: A marginal where every row has the same number of points.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w1-marginal">Mark as done</button> <a class="btn" href="../practice/w1.html?sub=w1-marginal">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../lessons/w1-joint.html"><small>← Previous</small>Joint PMF: one table for two variables</a><a class="next" href="../lessons/w1-cond.html"><small>Next →</small>Conditional PMF, the chain rule and Bayes</a></nav></main><aside class="toc"></aside></div></body></html>

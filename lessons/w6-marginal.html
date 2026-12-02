@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marginal densities and independence · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class=""><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class=""><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class=""><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class=""><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class=""><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details open><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class=""><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class="current"><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class=""><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w6.html">Week 6</a> › Lesson</div><span class="tag b">Week 6</span><span class="tag hi">High weight</span><span class="tag">~35 min</span>
+<h1>Marginal densities and independence</h1>
+<p class="muted">Squash a joint density onto one axis to get a marginal, and decide whether \(X\) and \(Y\) are independent.</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Double integrals</b><p>\(\int_c^d\int_a^b g(x,y)\,dx\,dy\): do the inner integral first, treating the outer variable as a constant, then integrate the result.</p></div><div class="card"><b>Regions from inequalities</b><p>\(x+y\lt1\) is the part of the plane below the line \(y=1-x\). \(0\le y\le x\) is the triangle under the diagonal.</p></div><div class="card"><b>Marginal PMF (discrete)</b><p>In week 1 you summed a joint table across a row: \(p_X(x)=\sum_yp_{XY}(x,y)\). The continuous version replaces the sum by an integral.</p></div><div class="card"><b>Independence of events</b><p>\(\Pr(A\cap B)=\Pr(A)\Pr(B)\): knowing \(B\) does not change the chance of \(A\).</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>A joint density holds the full story of \(X\) and \(Y\) together. Often you need just one of them. The <strong>marginal density</strong> \(f_X(x)\) collects all the probability at a given \(x\), whatever \(y\) is. You get it by integrating \(y\) out, along the vertical line at that \(x\), <strong>inside the support</strong>.</p>
+<p><strong>Independence</strong> asks: does learning \(X\) tell you anything about \(Y\)? For densities it means the joint is exactly the product of the marginals.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;The marginal \\(f_X(x)\\) is obtained by&quot;, &quot;o&quot;: [&quot;setting \\(y=0\\)&quot;, &quot;integrating \\(f_{XY}\\) over \\(x\\)&quot;, &quot;integrating \\(f_{XY}\\) over \\(y\\)&quot;, &quot;dividing by \\(f_Y\\)&quot;], &quot;a&quot;: 2, &quot;e&quot;: &quot;Integrate out the other variable, \\(y\\).&quot;, &quot;id&quot;: &quot;w6-marginal-big&quot;, &quot;sub&quot;: &quot;w6-marginal&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-marginal.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>Shine a torch sideways at the sand pile. The shadow on the wall is the marginal: it shows how much sand there is at each \(x\), adding up all the \(y\) values. Independence is like a pile built as 'row profile times column profile'. Its shape along \(y\) is the same at every \(x\), just scaled.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>\(f_X(x)=\int f_{XY}(x,y)\,dy\) and \(f_Y(y)=\int f_{XY}(x,y)\,dx\). \(X\) and \(Y\) are independent if and only if \(f_{XY}(x,y)=f_X(x)f_Y(y)\) for all \(x,y\).</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>\(f_{XY}=4xy\) on the unit square. $$f_X(x)=\int_0^14xy\,dy=2x,\qquad f_Y(y)=\int_0^14xy\,dx=2y.$$ \(f_Xf_Y=4xy=f_{XY}\), so \(X\) and \(Y\) are independent.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;\\(f_{XY}=6x^2y\\) on the unit square. \\(f_Y(y)=\\)&quot;, &quot;o&quot;: [&quot;\\(6y\\)&quot;, &quot;\\(3x^2\\)&quot;, &quot;\\(2y\\)&quot;, &quot;\\(y\\)&quot;], &quot;a&quot;: 2, &quot;e&quot;: &quot;\\(\\int_0^16x^2y\\,dx=2y\\).&quot;, &quot;id&quot;: &quot;w6-marginal-tiny&quot;, &quot;sub&quot;: &quot;w6-marginal&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-marginal.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: limits that depend on x (triangle)</h2><p>\(f_{XY}=8xy\) on \(0\le y\le x\le1\). For fixed \(x\), \(y\) runs from 0 to \(x\): $$f_X(x)=\int_0^x8xy\,dy=4x^3,\qquad f_Y(y)=\int_y^18xy\,dx=4y(1-y^2).$$ The product \(16x^3y(1-y^2)\ne8xy\), so they are dependent. A faster argument: the support is a triangle, so knowing \(X=0.1\) forces \(Y\le0.1\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;Uniform on \\(0\\le y\\le x\\le1\\) (density 2). \\(f_Y(y)=\\)&quot;, &quot;o&quot;: [&quot;\\(2(1-y)\\)&quot;, &quot;\\(2y\\)&quot;, &quot;\\(1\\)&quot;, &quot;\\(2\\)&quot;], &quot;a&quot;: 0, &quot;e&quot;: &quot;For fixed \\(y\\), \\(x\\) runs from \\(y\\) to 1: \\(\\int_y^12\\,dx=2(1-y)\\).&quot;, &quot;id&quot;: &quot;w6-marginal-L1&quot;, &quot;sub&quot;: &quot;w6-marginal&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-marginal.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: piecewise marginals</h2><p>Uniform on \(D=\{y\le2x,0\lt x\lt1\}\cup[1,2]\times[0,2]\), with density \(\tfrac13\): $$f_X(x)=\begin{cases}\int_0^{2x}\tfrac13dy=\tfrac{2x}{3}, & 0\lt x\lt1\\[2pt] \int_0^{2}\tfrac13dy=\tfrac23, & 1\le x\le2\end{cases}$$ Check: \(\tfrac13+\tfrac23=1\) ✓.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;In the piecewise example, find \\(\\Pr(X\\gt1.5)\\).&quot;, &quot;a&quot;: 0.3333333333333333, &quot;tol&quot;: 0.005, &quot;e&quot;: &quot;\\(\\int_{1.5}^2\\tfrac23dx=\\tfrac13\\).&quot;, &quot;id&quot;: &quot;w6-marginal-L2&quot;, &quot;sub&quot;: &quot;w6-marginal&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-marginal.html&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: product form on an unbounded rectangle</h2><p>\(f_{XY}=e^{-(x+y)}\) on \(x,y\ge0\) equals \(e^{-x}\cdot e^{-y}\): independent \(\operatorname{Exp}(1)\) variables. So $$\Pr(X\ge5,\ Y\le5)=\Pr(X\ge5)\Pr(Y\le5)=e^{-5}(1-e^{-5}).$$ By contrast, \(f_{XY}=xe^{-x(y+1)}\) on \(x,y\gt0\) does <strong>not</strong> factor (\(x\) and \(y\) are tied together in the exponent). Its marginal is \(f_X(x)=e^{-x}\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;Which pair is independent?&quot;, &quot;o&quot;: [&quot;\\(f=8xy\\) on \\(y\\le x\\)&quot;, &quot;\\(f=xe^{-x(y+1)}\\)&quot;, &quot;\\(f=6e^{-2x-3y}\\), \\(x,y\\gt0\\)&quot;, &quot;uniform on a disk&quot;], &quot;a&quot;: 2, &quot;e&quot;: &quot;Only C factors on a rectangle: \\(2e^{-2x}\\cdot3e^{-3y}\\).&quot;, &quot;id&quot;: &quot;w6-marginal-L3&quot;, &quot;sub&quot;: &quot;w6-marginal&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-marginal.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$f_X(x)=\int_{-\infty}^{\infty}f_{XY}(x,y)\,dy,\qquad f_Y(y)=\int_{-\infty}^{\infty}f_{XY}(x,y)\,dx,\qquad X\perp Y\iff f_{XY}=f_Xf_Y$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(f_X\)</td><td>marginal density of \(X\)</td></tr><tr><td>\(X\perp Y\)</td><td>\(X\) and \(Y\) are independent</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(f_{XY}=\\tfrac23(x+1)\\) on the unit square. Find \\(f_Y(0.3)\\).&quot;, &quot;a&quot;: 1, &quot;e&quot;: &quot;\\(\\int_0^1\\tfrac23(x+1)dx=\\tfrac23\\cdot\\tfrac32=1\\) for every \\(y\\): \\(Y\\) is uniform.&quot;, &quot;id&quot;: &quot;w6-marginal-formula&quot;, &quot;sub&quot;: &quot;w6-marginal&quot;, &quot;w&quot;: 6, &quot;href&quot;: &quot;lessons/w6-marginal.html&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p>Constant limits on a triangle. For \(0\le y\le x\), the marginal of \(X\) integrates \(y\) from 0 to \(x\).</p></div><div class="box trap"><p>A marginal of \(X\) that still contains \(y\).</p></div><div class="box trap"><p>Product formula, non-rectangular support: still dependent.</p></div><div class="box trap"><p>Forgetting the 'otherwise 0' part and the piecewise pieces.</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>Marginal: integrate out the other variable, with limits from the support.</li><li>Independent: \(f_{XY}=f_Xf_Y\) everywhere.</li><li>Shortcut: product form on a rectangle means independent; any other support means dependent.</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Shadow on the wall'</strong> for marginals, and <strong>'Rectangle and product'</strong> for independence.</p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>\(f_{XY}=\tfrac23(x+1)\) on the unit square. Are \(X,Y\) independent? Find \(\Pr(X\gt Y)\).</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>\(f_X=\tfrac23(x+1)\) and \(f_Y=1\). The product equals \(f_{XY}\): independent. $$\Pr(X\gt Y)=\int_0^1\int_0^x\tfrac23(x+1)\,dy\,dx=\tfrac23\int_0^1(x^2+x)dx=\tfrac23\cdot\tfrac56=\tfrac59\approx0.556.$$</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w5-pa-7.html">Week 5 PA Q7</a>: Marginal density by integrating out \(y\).</li><li><a href="../q/w5-pa-8.html">Week 5 PA Q8</a>: Find \(k\), then the marginal of \(Y\).</li><li><a href="../q/w5-pa-9.html">Week 5 PA Q9</a>: Independence gives the joint as a product; then integrate over a region.</li><li><a href="../q/w5-pa-10.html">Week 5 PA Q10</a>: Independence test with a non-rectangular support.</li><li><a href="../q/w5-pa-11.html">Week 5 PA Q11</a>: Uniform on a rectangle.</li><li><a href="../q/w6-pa-4.html">Week 6 PA Q4</a>: Marginal density by integrating out \(y\).</li><li><a href="../q/w6-pa-5.html">Week 6 PA Q5</a>: Find \(k\), then the marginal of \(Y\).</li><li><a href="../q/w6-pa-6.html">Week 6 PA Q6</a>: Independence gives the joint as a product; then integrate over a region.</li><li><a href="../q/w6-pa-7.html">Week 6 PA Q7</a>: Independence test with a non-rectangular support.</li><li><a href="../q/w6-ga-1.html">Week 6 GA Q1</a>: Independence for a product density on a square.</li><li><a href="../q/w6-ga-3.html">Week 6 GA Q3</a>: Piecewise marginal of a 2D uniform distribution.</li><li><a href="../q/w6-ga-7.html">Week 6 GA Q7</a>: Independent exponentials from a factorising density.</li><li><a href="../q/w6-ga-9.html">Week 6 GA Q9</a>: Independence when the density does not involve \(y\).</li><li><a href="../q/w6-ga-10.html">Week 6 GA Q10</a>: Probability of a triangle under a non-uniform density.</li><li><a href="../q/w6-ga-15i.html">Week 6 GA Q15(i)</a>: Marginal when the variables are tangled in the exponent.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w6-marginal">Mark as done</button> <a class="btn" href="../practice/w6.html?sub=w6-marginal">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../lessons/w6-joint.html"><small>← Previous</small>Joint density: probability as volume</a><a class="next" href="../lessons/w6-cond.html"><small>Next →</small>Conditional density and conditional expectation</a></nav></main><aside class="toc"></aside></div></body></html>

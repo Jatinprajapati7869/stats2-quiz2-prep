@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expected value and linearity · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class=""><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details open><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class="current"><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class=""><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class=""><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class=""><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class=""><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class=""><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class=""><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w3.html">Week 3</a> › Lesson</div><span class="tag b">Week 3</span><span class="tag">~30 min</span>
+<h1>Expected value and linearity</h1>
+<p class="muted">The average of a random variable, the average of a function of it, and the one rule (linearity) that makes sums easy.</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Probability mass function (pmf)</b><p>A table that lists each value \(t\) of \(X\) and its probability \(p_X(t)\). The probabilities add up to 1. A fair die has \(p_X(t)=\tfrac16\) for \(t=1,\dots,6\).</p></div><div class="card"><b>Sigma notation</b><p>\(\sum_{t=1}^{3}t^2\) means \(1^2+2^2+3^2=14\). It is just a short way to write a long sum.</p></div><div class="card"><b>Weighted average</b><p>If marks are 60 (weight 1) and 90 (weight 3), the weighted average is \(\tfrac{60\cdot1+90\cdot3}{4}=82.5\), not 75. Heavier weights pull the average towards them.</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>A random variable has many possible values. We often want <strong>one number</strong> that represents it: where is it centred? The expected value \(\mathbb{E}[X]\) is that number. If you repeated the experiment thousands of times and averaged the results, you would land very close to \(\mathbb{E}[X]\).</p>
+<p>The most useful fact in the whole week is <strong>linearity</strong>: the expected value of a sum is the sum of the expected values, with no conditions at all.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;The expected value of a fair die roll is 3.5. Which statement is correct?&quot;, &quot;o&quot;: [&quot;It is the middle roll that must appear&quot;, &quot;It is 3 because we round&quot;, &quot;It is the most likely roll&quot;, &quot;It is the long-run average, even though 3.5 can never be rolled&quot;], &quot;a&quot;: 3, &quot;e&quot;: &quot;The expected value is the average of many repetitions, not a possible outcome.&quot;, &quot;id&quot;: &quot;w3-expect-big&quot;, &quot;sub&quot;: &quot;w3-expect&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-expect.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>Think of a seesaw. Put a weight at each possible value, as heavy as its probability. The expected value is the point where the seesaw balances. A casino sets its odds so that the balance point of your winnings is slightly below zero.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>The expected value of a discrete random variable is \(\mathbb{E}[X]=\sum_t t\,p_X(t)\): each value times its probability, added up.</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>A fair die. \(\mathbb{E}[X]=1\cdot\tfrac16+2\cdot\tfrac16+\dots+6\cdot\tfrac16=\tfrac{21}6=3.5\). Notice that 3.5 is not a possible roll. The expected value need not be a value the variable can take.</p>
+<p>A bet: win Rs. 3 with probability \(\tfrac16\), lose Rs. 1 with probability \(\tfrac56\). \(\mathbb{E}=3\cdot\tfrac16-1\cdot\tfrac56=-\tfrac13\). On average you lose a third of a rupee per bet.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;Win Rs. 5 with probability \\(0.2\\), otherwise win 0. Find the expected winnings.&quot;, &quot;a&quot;: 1, &quot;e&quot;: &quot;\\(5\\cdot0.2=1\\).&quot;, &quot;id&quot;: &quot;w3-expect-tiny&quot;, &quot;sub&quot;: &quot;w3-expect&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-expect.html&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: the expected value of a function</h2><p>To get \(\mathbb{E}[g(X)]\), apply \(g\) to each value, then weight. <strong>Do not</strong> compute \(g(\mathbb{E}X)\).</p>
+<p>For the die, \(\mathbb{E}[X^2]=\tfrac{1+4+9+16+25+36}{6}=\tfrac{91}6\approx15.17\), which is not \((3.5)^2=12.25\).</p>
+<p>For two variables: \(\mathbb{E}[g(X,Y)]=\sum_{x,y}g(x,y)\,p_{XY}(x,y)\). Example: with \(p_{XY}=\tfrac{x+y}{9}\) on \(x\in\{0,1,2\}\), \(y\in\{0,1\}\), the mean of \(Z=XY+Y^2\) is \(\tfrac{14}{9}\) (Week 3 PA Q4).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X\\) is 0, 1, 2 with probabilities \\(0.5,0.3,0.2\\). Find \\(\\mathbb{E}[X^2]\\).&quot;, &quot;a&quot;: 1.1, &quot;tol&quot;: 0.01, &quot;e&quot;: &quot;\\(0\\cdot0.5+1\\cdot0.3+4\\cdot0.2=1.1\\). (Note \\((\\mathbb{E}X)^2=0.49\\) is different.)&quot;, &quot;id&quot;: &quot;w3-expect-L1&quot;, &quot;sub&quot;: &quot;w3-expect&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-expect.html&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: linearity and indicators</h2><p><strong>Linearity:</strong> \(\mathbb{E}[aX+bY+c]=a\mathbb{E}X+b\mathbb{E}Y+c\). It works even if \(X\) and \(Y\) depend on each other.</p>
+<p><strong>Indicator trick.</strong> To count something, write it as a sum of 0/1 variables and add their probabilities. Example: ten balls numbered 1 to 10, remove 6 without replacement, \(X=\) sum. Each ball removed has mean \(5.5\), so \(\mathbb{E}X=6\cdot5.5=33\), with no need to understand the dependence.</p>
+<p>Another: two coins with head probabilities 0.4 and 0.6. \(\mathbb{E}[\text{heads}]=0.4+0.6=1\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;Three independent coins land heads with probabilities \\(0.2,0.5,0.9\\). Expected number of heads?&quot;, &quot;a&quot;: 1.6, &quot;e&quot;: &quot;Add the probabilities: \\(0.2+0.5+0.9=1.6\\).&quot;, &quot;id&quot;: &quot;w3-expect-L2&quot;, &quot;sub&quot;: &quot;w3-expect&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-expect.html&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: standard means and random sums</h2><p>Memorise these means: Bernoulli\((p)\): \(p\). Binomial\((n,p)\): \(np\). Geometric\((p)\): \(\tfrac1p\). Poisson\((\lambda)\): \(\lambda\). Uniform\(\{a,\dots,b\}\): \(\tfrac{a+b}2\).</p>
+<p><strong>Random sum.</strong> If the number of customers \(N\) has mean 60 and each spends on average Rs. 37, the expected total is \(60\cdot37=2220\). In general, \(\mathbb{E}[\text{total}]=\mathbb{E}[N]\cdot\text{mean of one}\).</p>
+<p><strong>Thinning.</strong> If \(X\sim\operatorname{Poisson}(21)\) and each item is kept independently with probability \(\tfrac23\), the kept count has mean \(14\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;\\(N\\sim\\operatorname{Poisson}(10)\\) emails arrive per hour; each is spam with probability \\(0.3\\). Expected spam per hour?&quot;, &quot;o&quot;: [&quot;\\(10\\)&quot;, &quot;\\(0.3\\)&quot;, &quot;\\(3\\)&quot;, &quot;\\(7\\)&quot;], &quot;a&quot;: 2, &quot;e&quot;: &quot;Thinning: \\(0.3\\cdot10=3\\). Option D is the non-spam count.&quot;, &quot;id&quot;: &quot;w3-expect-L3&quot;, &quot;sub&quot;: &quot;w3-expect&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-expect.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$\mathbb{E}[g(X)]=\sum_{t}g(t)\,p_X(t),\qquad \mathbb{E}[aX+bY+c]=a\,\mathbb{E}[X]+b\,\mathbb{E}[Y]+c$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(\mathbb{E}[\cdot]\)</td><td>expected value (average)</td></tr><tr><td>\(t\)</td><td>a possible value of \(X\)</td></tr><tr><td>\(p_X(t)\)</td><td>the probability that \(X=t\)</td></tr><tr><td>\(g\)</td><td>any function, such as \(g(t)=t^2\)</td></tr><tr><td>\(a,b,c\)</td><td>constants</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;msq&quot;, &quot;q&quot;: &quot;Select all that hold for every pair of random variables \\(X,Y\\).&quot;, &quot;o&quot;: [&quot;\\(\\mathbb{E}[X+Y]=\\mathbb{E}X+\\mathbb{E}Y\\)&quot;, &quot;\\(\\mathbb{E}[X^2]=(\\mathbb{E}X)^2\\)&quot;, &quot;\\(\\mathbb{E}[2X+1]=2\\mathbb{E}X+1\\)&quot;, &quot;\\(\\mathbb{E}[XY]=\\mathbb{E}X\\,\\mathbb{E}Y\\)&quot;], &quot;a&quot;: [0, 2], &quot;e&quot;: &quot;Linearity always holds. The product rule needs independence. The square rule is false: the gap is \\(\\operatorname{Var}X\\).&quot;, &quot;id&quot;: &quot;w3-expect-formula&quot;, &quot;sub&quot;: &quot;w3-expect&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-expect.html&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p>Computing \(g(\mathbb{E}X)\) instead of \(\mathbb{E}[g(X)]\). For example \(\mathbb{E}[X^2]\ne(\mathbb{E}X)^2\).</p></div><div class="box trap"><p>Thinking \(\mathbb{E}[XY]=\mathbb{E}X\,\mathbb{E}Y\) always. That needs independence. Linearity of a sum does not.</p></div><div class="box trap"><p>Reading the wrong event: 'not detected' versus 'detected', 'tail' versus 'head'.</p></div><div class="box trap"><p>Averaging without weights: the plain average of 30, 40, 50 is 40, but the weighted mean spend can be 37.</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>\(\mathbb{E}[X]=\sum t\,p_X(t)\): the balance point.</li><li>Linearity always holds. Count with indicators.</li><li>Function: weight \(g(t)\), not \(g(\mathbb{E}X)\).</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Value times chance, add them up. Sums just add.'</strong></p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>A box has 4 red and 6 blue balls. Draw 3 without replacement. Find the expected number of red balls drawn, and the expected number of blue.</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>Each draw is red with probability \(\tfrac4{10}\) (by symmetry, even without replacement). So \(\mathbb{E}[\text{red}]=3\cdot\tfrac4{10}=1.2\) and \(\mathbb{E}[\text{blue}]=3-1.2=1.8\).</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w3-pa-1.html">Week 3 PA Q1</a>: Binomial mean \(np\) and variance \(np(1-p)\); solve for \(n\) and \(p\).</li><li><a href="../q/w3-pa-3.html">Week 3 PA Q3</a>: Linearity of expectation and conditional expectation of a binomial thinning.</li><li><a href="../q/w3-pa-4.html">Week 3 PA Q4</a>: Expectation of a function of two discrete variables.</li><li><a href="../q/w3-pa-9.html">Week 3 PA Q9</a>: Expectation of a random sum \(\sum_{i=1}^{N}Y_i\) (Wald's identity), using conditioning on \(N\).</li><li><a href="../q/w3-pa-10.html">Week 3 PA Q10</a>: Linearity of expectation: it works even when the draws are dependent (without replacement).</li><li><a href="../q/w3-ga-4.html">Week 3 GA Q4</a>: Linearity of expectation with indicator variables.</li><li><a href="../q/w3-ga-11.html">Week 3 GA Q11</a>: Linearity of expectation with a hypergeometric count per class.</li><li><a href="../q/w3-ga-12.html">Week 3 GA Q12</a>: Expected value from a two-stage multiplicative model.</li><li><a href="../q/w3-ga-13.html">Week 3 GA Q13</a>: Linearity of expectation versus a full hypergeometric pmf.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w3-expect">Mark as done</button> <a class="btn" href="../practice/w3.html?sub=w3-expect">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../weeks/w3.html"><small>← Previous</small>Week 3 overview</a><a class="next" href="../lessons/w3-var.html"><small>Next →</small>Variance, covariance and correlation</a></nav></main><aside class="toc"></aside></div></body></html>

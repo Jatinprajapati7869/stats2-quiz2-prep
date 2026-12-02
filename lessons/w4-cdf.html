@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Density and CDF: probability as area · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script><script defer src="../assets/widgets.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class=""><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class=""><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details open><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class="current"><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class=""><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class=""><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class=""><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class=""><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class=""><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w4.html">Week 4</a> › Lesson</div><span class="tag b">Week 4</span><span class="tag">~35 min</span>
+<h1>Density and CDF: probability as area</h1>
+<p class="muted">How to turn a density into a CDF and back, read piecewise definitions, spot jumps, and find percentiles.</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Integrals as area</b><p>\(\int_a^bf(x)\,dx\) is the area under \(f\) between \(a\) and \(b\). For example \(\int_0^1 2x\,dx=1\), the area of a triangle with base 1 and height 2.</p></div><div class="card"><b>Piecewise function</b><p>A function with different formulas on different intervals, such as \(f(x)=x\) on \([0,1]\) and \(2-x\) on \([1,2]\). You always use the piece that contains your \(x\).</p></div><div class="card"><b>Derivative as slope</b><p>\(\tfrac{d}{dx}x^2=2x\). Differentiating undoes integrating.</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>For a discrete variable you list probabilities. For a continuous one, such as a waiting time, any single exact value has probability <strong>zero</strong>. Instead you describe how the probability is <strong>spread out</strong>: a curve \(f_X\), the density. The probability of an interval is the <strong>area</strong> under it.</p>
+<p>The CDF \(F_X(x)=\Pr(X\le x)\) is the <strong>running total</strong> of that area. It carries the same information as the density, and it makes interval probabilities a simple subtraction.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;For a continuous random variable, \\(\\Pr(X=3)\\) is&quot;, &quot;o&quot;: [&quot;\\(1\\)&quot;, &quot;\\(F_X(3)\\)&quot;, &quot;\\(f_X(3)\\)&quot;, &quot;\\(0\\)&quot;], &quot;a&quot;: 3, &quot;e&quot;: &quot;Probability is area, and a single point has no width.&quot;, &quot;id&quot;: &quot;w4-cdf-big&quot;, &quot;sub&quot;: &quot;w4-cdf&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-cdf.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>Picture a stretch of road with sand poured along it. The height of the pile at a point is the density, and the total sand is 1. The CDF at \(x\) is the amount of sand that lies to the left of \(x\). Ask how much sand is between two marks and you subtract the two running totals.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>A density \(f_X\) satisfies \(f_X\ge0\) and \(\int_{-\infty}^\infty f_X=1\). The CDF is \(F_X(x)=\int_{-\infty}^xf_X(t)\,dt\), so \(f_X=F_X'\) and \(\Pr(a\lt X\le b)=F_X(b)-F_X(a)\).</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>\(f(x)=2x\) on \([0,1]\), 0 elsewhere. Check: \(\int_0^12x\,dx=1\) ✓.</p>
+<p>CDF: \(F(x)=\int_0^x2t\,dt=x^2\) on \([0,1]\). Then \(\Pr(0.5\lt X\lt1)=F(1)-F(0.5)=1-0.25=0.75\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(f(x)=3x^2\\) on \\([0,1]\\). Find \\(\\Pr(X\\lt0.5)\\).&quot;, &quot;a&quot;: 0.125, &quot;e&quot;: &quot;\\(F(x)=x^3\\), so \\(F(0.5)=0.125\\).&quot;, &quot;id&quot;: &quot;w4-cdf-tiny&quot;, &quot;sub&quot;: &quot;w4-cdf&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-cdf.html&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: from density to CDF, piece by piece</h2><p>A constant \(k\) in a density comes from \(\int f=1\). For \(f(x)=\tfrac x2\) on \([0,2]\): the area is \(1\) ✓, and \(F(x)=\tfrac{x^2}4\), so \(\Pr(1\lt X\lt2)=1-\tfrac14=\tfrac34\).</p>
+<p>For a piecewise density, integrate piece by piece and <strong>carry the total so far</strong>. The triangle \(f=x\) on \([0,1]\), \(f=2-x\) on \([1,2]\) has area \(\tfrac12+\tfrac12=1\). Its CDF is \(\tfrac{x^2}2\) on \([0,1]\) and \(1-\tfrac{(2-x)^2}2\) on \([1,2]\). At \(x=1.5\): \(F=1-\tfrac{0.25}{2}=0.875\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(f(x)=kx^2\\) on \\([0,3]\\). Find \\(k\\) (4 decimals).&quot;, &quot;a&quot;: 0.1111111111111111, &quot;tol&quot;: 0.0005, &quot;e&quot;: &quot;\\(\\int_0^3x^2dx=9\\), so \\(k=\\tfrac19\\approx0.1111\\).&quot;, &quot;id&quot;: &quot;w4-cdf-L1&quot;, &quot;sub&quot;: &quot;w4-cdf&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-cdf.html&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: from CDF to density, and jumps</h2><p>Differentiate each piece: \(F(x)=x^3\) on \([0,1]\) gives \(f(x)=3x^2\).</p>
+<p>If \(F\) <strong>jumps</strong> at a point, there is a point mass. Take \(F(x)=0\) for \(x\lt0\), \(0.5+0.1x\) on \([0,5]\), and 1 after. At 0 it jumps from 0 to 0.5, so \(\Pr(X=0)=0.5\). On \((0,5]\) it rises smoothly with density 0.1. Then \(\Pr(1\lt X\le3)=0.8-0.6=0.2\).</p>
+<p>To find an unknown constant in a CDF, use the piece that contains the given point, and use continuity where pieces join.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(F(x)=0\\) (\\(x\\lt0\\)), \\(0.5+0.1x\\) on \\([0,5]\\), 1 after. Find \\(\\Pr(X=0)\\).&quot;, &quot;a&quot;: 0.5, &quot;e&quot;: &quot;The jump at 0 is 0.5.&quot;, &quot;id&quot;: &quot;w4-cdf-L2&quot;, &quot;sub&quot;: &quot;w4-cdf&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-cdf.html&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: percentiles and conditioning</h2><p>The \(q\)-th percentile \(p\) solves \(F(p)=q\). For \(F=x^2\) on \([0,1]\): median \(x^2=\tfrac12\), \(x=\tfrac1{\sqrt2}\approx0.7071\). The 80th percentile is \(\sqrt{0.8}\approx0.8944\).</p>
+<p><strong>Conditioning:</strong> shrink to the condition, then divide. With \(F=x^2\): \(\Pr(X\gt0.5\mid X\gt0.25)=\tfrac{1-0.25}{1-0.0625}=0.8\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(F(x)=x^2\\) on \\([0,1]\\). Find the 80th percentile (3 decimals).&quot;, &quot;a&quot;: 0.8944271909999159, &quot;tol&quot;: 0.002, &quot;e&quot;: &quot;\\(x^2=0.8\\), \\(x=0.894\\).&quot;, &quot;id&quot;: &quot;w4-cdf-L3&quot;, &quot;sub&quot;: &quot;w4-cdf&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-cdf.html&quot;}"></div>
+<div class="card" data-widget="dist"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$F_X(x)=\int_{-\infty}^xf_X(t)\,dt,\qquad f_X=F_X',\qquad \Pr(a\lt X\le b)=F_X(b)-F_X(a)$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(f_X\)</td><td>the density: probability per unit length</td></tr><tr><td>\(F_X(x)\)</td><td>\(\Pr(X\le x)\): the area to the left of \(x\)</td></tr><tr><td>\(\int f=1\)</td><td>the total area is 1</td></tr><tr><td>\(F(p)=q\)</td><td>\(p\) is the \(q\)-th percentile</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;\\(\\Pr(a\\lt X\\le b)\\) equals&quot;, &quot;o&quot;: [&quot;\\(F(a)-F(b)\\)&quot;, &quot;\\(F(b)+F(a)\\)&quot;, &quot;\\(f(b)-f(a)\\)&quot;, &quot;\\(F(b)-F(a)\\)&quot;], &quot;a&quot;: 3, &quot;e&quot;: &quot;Area up to \\(b\\) minus area up to \\(a\\).&quot;, &quot;id&quot;: &quot;w4-cdf-formula&quot;, &quot;sub&quot;: &quot;w4-cdf&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-cdf.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p>Forgetting to check \(\int f=1\) before using the density.</p></div><div class="box trap"><p>Using the wrong piece of a piecewise CDF. Pick the piece by where \(x\) lies.</p></div><div class="box trap"><p>Reading the percentile off the \(x\)-axis instead of solving \(F(p)=q\).</p></div><div class="box trap"><p>Thinking \(f_X(x)\) is a probability (it can exceed 1).</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>Density: non-negative, area 1. CDF: running area, \(f=F'\).</li><li>Interval probability is \(F(b)-F(a)\). Jumps are point masses.</li><li>Percentile: solve \(F(p)=q\). Conditional: shrink, then divide.</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Area under the curve, running total, subtract.'</strong></p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>\(f(x)=\tfrac{x}{8}\) on \([0,4]\). Find \(\Pr(1\lt X\lt3)\) and the median.</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>\(F(x)=\tfrac{x^2}{16}\). \(\Pr=\tfrac{9-1}{16}=\tfrac12\). Median: \(\tfrac{m^2}{16}=\tfrac12\), \(m=\sqrt8\approx2.828\).</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w4-pa-1.html">Week 4 PA Q1</a>: Probability as area under the density; the density is zero outside its support.</li><li><a href="../q/w4-pa-2.html">Week 4 PA Q2</a>: Meaning of the density at a point, and continuity of the CDF.</li><li><a href="../q/w4-pa-3.html">Week 4 PA Q3</a>: Probability of an interval from a polynomial density.</li><li><a href="../q/w4-pa-5.html">Week 4 PA Q5</a>: Reading a CDF: continuity and differentiating to get the PDF.</li><li><a href="../q/w4-pa-6.html">Week 4 PA Q6</a>: A conditional probability written with CDF values.</li><li><a href="../q/w4-pa-8.html">Week 4 PA Q8</a>: Getting a PDF by differentiating a piecewise CDF.</li><li><a href="../q/w4-pa-9.html">Week 4 PA Q9</a>: Normalising a piecewise density.</li><li><a href="../q/w4-pa-10.html">Week 4 PA Q10</a>: Building a CDF from a piecewise density.</li><li><a href="../q/w4-pa-11.html">Week 4 PA Q11</a>: Using the CDF for a tail probability, then a binomial count over independent copies.</li><li><a href="../q/w4-ga-1.html">Week 4 GA Q1</a>: Normalising a density, then solving \(F(m)=\tfrac12\).</li><li><a href="../q/w4-ga-2i.html">Week 4 GA Q2(i)</a>: Complement rule with a CDF, and intersection of nested events.</li><li><a href="../q/w4-ga-2ii.html">Week 4 GA Q2(ii)</a>: Conditional probability from a CDF.</li><li><a href="../q/w4-ga-5.html">Week 4 GA Q5</a>: Normalising a density with an infinite range.</li><li><a href="../q/w4-ga-7.html">Week 4 GA Q7</a>: Conditional probability with a polynomial density.</li><li><a href="../q/w4-ga-10.html">Week 4 GA Q10</a>: Point probabilities from jumps in a CDF.</li><li><a href="../q/w4-ga-11.html">Week 4 GA Q11</a>: Point probabilities from jumps in a CDF.</li><li><a href="../q/w4-ga-12.html">Week 4 GA Q12</a>: Point probabilities from jumps in a CDF; probabilities add to 1.</li><li><a href="../q/w4-ga-15.html">Week 4 GA Q15</a>: Normalising a density, then solving a tail condition for a cut-off.</li><li><a href="../q/w4-ga-16.html">Week 4 GA Q16</a>: Interval probability \(F(b)-F(a)\).</li><li><a href="../q/w4-ga-18.html">Week 4 GA Q18</a>: Normalising, building the CDF and solving \(F(p)=0.75\).</li><li><a href="../q/w4-ga-19.html">Week 4 GA Q19</a>: Solving for a constant in a CDF, then an interval probability.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w4-cdf">Mark as done</button> <a class="btn" href="../practice/w4.html?sub=w4-cdf">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../weeks/w4.html"><small>← Previous</small>Week 4 overview</a><a class="next" href="../lessons/w4-unexp.html"><small>Next →</small>Uniform and exponential distributions</a></nav></main><aside class="toc"></aside></div></body></html>

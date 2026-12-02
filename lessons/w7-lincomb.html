@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sums and linear combinations of independent random variables · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class=""><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class=""><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class=""><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class=""><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class=""><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class=""><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class=""><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details open><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class="current"><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w7.html">Week 7</a> › Lesson</div><span class="tag b">Week 7</span><span class="tag hi">High weight</span><span class="tag">~30 min</span>
+<h1>Sums and linear combinations of independent random variables</h1>
+<p class="muted">Mean and variance of \(a_1X_1+\cdots+a_nX_n\): means follow the weights, variances follow the squared weights, and normals stay normal.</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Expected value</b><p>\(\mathbb{E}[X]\) is the long-run average of \(X\). It is <b>linear</b>: \(\mathbb{E}[aX+bY]=a\,\mathbb{E}[X]+b\,\mathbb{E}[Y]\) for any constants \(a,b\), always.</p></div><div class="card"><b>Variance and standard deviation</b><p>\(\operatorname{Var}(X)=\mathbb{E}[X^2]-(\mathbb{E}[X])^2\) measures spread. Scaling squares: \(\operatorname{Var}(aX)=a^2\operatorname{Var}(X)\). The standard deviation is \(\sqrt{\operatorname{Var}(X)}\), in the same units as \(X\).</p></div><div class="card"><b>Independent means uncorrelated</b><p>\(X_i\) and \(X_j\) are <b>uncorrelated</b> if \(\mathbb{E}[X_iX_j]=\mathbb{E}[X_i]\mathbb{E}[X_j]\). Independent variables are always uncorrelated, so every result below holds for independent variables.</p></div><div class="card"><b>Standardising a normal</b><p>If \(Y\sim\operatorname{Normal}(m,s^2)\) then \(Z=\tfrac{Y-m}{s}\sim\operatorname{Normal}(0,1)\), and \(\Pr(Y\le y)=F_Z\big(\tfrac{y-m}{s}\big)\).</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>Many things you care about are <strong>weighted sums</strong> of random pieces: a final grade (70% coursework plus 30% project), a total bill, a portfolio, and the sample mean itself (weights \(\tfrac1n\)). You need their mean and variance.</p>
+<p>The mean is easy: it follows the weights. The variance is the one to watch: for independent pieces, each variance is multiplied by the <strong>square</strong> of its weight. That single rule explains why averaging reduces spread and why subtracting never cancels noise.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;For independent \\(X,Y\\), \\(\\operatorname{Var}(X-Y)\\) equals&quot;, &quot;o&quot;: [&quot;\\(\\operatorname{Var}(X)-\\operatorname{Var}(Y)\\)&quot;, &quot;\\(0\\)&quot;, &quot;\\(\\lvert\\operatorname{Var}(X)-\\operatorname{Var}(Y)\\rvert\\)&quot;, &quot;\\(\\operatorname{Var}(X)+\\operatorname{Var}(Y)\\)&quot;], &quot;a&quot;: 3, &quot;e&quot;: &quot;The weight \\(-1\\) is squared to \\(+1\\). Variances never subtract.&quot;, &quot;id&quot;: &quot;w7-lincomb-big&quot;, &quot;sub&quot;: &quot;w7-lincomb&quot;, &quot;w&quot;: 7, &quot;href&quot;: &quot;lessons/w7-lincomb.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>Think of independent speakers in a room making random noise. Turning on more speakers always makes the room noisier: noise power adds. Turning one speaker to half volume cuts its noise power to a quarter (\(\tfrac12\) squared). Playing a speaker 'in reverse' (a minus sign) is still noise: you cannot cancel an independent noise by subtracting it.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>A <strong>linear combination</strong> is \(S=a_1X_1+\cdots+a_nX_n\) with constants \(a_i\); then \(\mathbb{E}[S]=\sum a_i\mathbb{E}[X_i]\), and if the \(X_i\) are independent (or uncorrelated) \(\operatorname{Var}(S)=\sum a_i^2\operatorname{Var}(X_i)\).</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>\(X\) and \(Y\) are independent with \(\mathbb{E}[X]=3\), \(\mathbb{E}[Y]=5\), \(\operatorname{Var}(X)=\operatorname{Var}(Y)=1\).</p>
+<p>\(\mathbb{E}[X-Y]=3-5=-2\).</p>
+<p>\(\operatorname{Var}(X+Y)=1+1=2\) and \(\operatorname{Var}(X-Y)=1^2\cdot1+(-1)^2\cdot1=2\). Same answer: the minus sign is squared away.</p>
+<p>\(\operatorname{Var}(2X)=2^2\cdot1=4\), not 2.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X,Y\\) independent, \\(\\operatorname{Var}(X)=2\\), \\(\\operatorname{Var}(Y)=3\\). Find \\(\\operatorname{Var}(X-Y)\\).&quot;, &quot;a&quot;: 5, &quot;e&quot;: &quot;\\(2+3=5\\).&quot;, &quot;id&quot;: &quot;w7-lincomb-tiny&quot;, &quot;sub&quot;: &quot;w7-lincomb&quot;, &quot;w&quot;: 7, &quot;href&quot;: &quot;lessons/w7-lincomb.html&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: sums: means add, variances add when independent</h2><p>For \(S=X_1+\cdots+X_n\): \(\mathbb{E}[S]=\mathbb{E}[X_1]+\cdots+\mathbb{E}[X_n]\) <b>always</b>. If the \(X_i\) are pairwise uncorrelated (for example independent), \(\operatorname{Var}(S)=\operatorname{Var}(X_1)+\cdots+\operatorname{Var}(X_n)\).</p>
+<p>Example: one fair die has mean \(3.5\) and variance \(\tfrac{35}{12}\). For the total of two dice: mean 7, variance \(\tfrac{35}{6}\approx5.83\).</p>
+<p>Standard deviations do <b>not</b> add. The standard deviation of the total is \(\sqrt{35/6}\approx2.42\), not \(2\sqrt{35/12}\approx3.42\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X_1,X_2,X_3\\) independent, each with variance 4. Find \\(\\operatorname{Var}(X_1+X_2+X_3)\\).&quot;, &quot;a&quot;: 12, &quot;e&quot;: &quot;Variances add: \\(4+4+4=12\\).&quot;, &quot;id&quot;: &quot;w7-lincomb-L1&quot;, &quot;sub&quot;: &quot;w7-lincomb&quot;, &quot;w&quot;: 7, &quot;href&quot;: &quot;lessons/w7-lincomb.html&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: scaling and minus signs</h2><p>Each coefficient is squared: $$\operatorname{Var}(3X_1+2X_2-4X_3)=9\operatorname{Var}(X_1)+4\operatorname{Var}(X_2)+16\operatorname{Var}(X_3).$$ With iid Bernoulli\((\tfrac23)\) samples (variance \(\tfrac29\)) this is \(29\cdot\tfrac29=\tfrac{58}{9}\).</p>
+<p>Word problem (graded Q11): final score \(=0.7X+0.3Y\) with \(\operatorname{Var}(X)=15\), \(\operatorname{Var}(Y)=30\), uncorrelated: $$0.49\cdot15+0.09\cdot30=7.35+2.7=10.05.$$</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X,Y\\) independent, \\(\\operatorname{Var}(X)=1\\), \\(\\operatorname{Var}(Y)=2\\). Find \\(\\operatorname{Var}(2X-3Y)\\).&quot;, &quot;a&quot;: 22, &quot;e&quot;: &quot;\\(4\\cdot1+9\\cdot2=22\\).&quot;, &quot;id&quot;: &quot;w7-lincomb-L2&quot;, &quot;sub&quot;: &quot;w7-lincomb&quot;, &quot;w&quot;: 7, &quot;href&quot;: &quot;lessons/w7-lincomb.html&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: weighted averages: equal weights win</h2><p>Take iid \(X_1,X_2,X_3\) and weights that add to 1. Every such average has mean \(\mu\). The variance is \(\sigma^2\sum a_i^2\): $$\tfrac13,\tfrac13,\tfrac13:\ \tfrac13\sigma^2\approx0.333\sigma^2,\qquad 0.2,0.3,0.5:\ 0.38\sigma^2,\qquad 0.1,0.3,0.6:\ 0.46\sigma^2.$$ For a fixed total of 1, \(\sum a_i^2\) is smallest when the weights are equal. That is why the plain sample mean is the best way to average iid data. The more unequal the weights, the bigger the variance.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;\\(X_1,X_2\\) iid. Which estimator of \\(\\mu\\) has the smallest variance?&quot;, &quot;o&quot;: [&quot;\\(0.3X_1+0.7X_2\\)&quot;, &quot;\\(0.9X_1+0.1X_2\\)&quot;, &quot;\\(X_1\\)&quot;, &quot;\\(\\tfrac12X_1+\\tfrac12X_2\\)&quot;], &quot;a&quot;: 3, &quot;e&quot;: &quot;\\(\\sum a_i^2\\) is \\(0.5\\), \\(0.58\\), \\(1\\), \\(0.82\\). Equal weights give the smallest.&quot;, &quot;id&quot;: &quot;w7-lincomb-L3&quot;, &quot;sub&quot;: &quot;w7-lincomb&quot;, &quot;w&quot;: 7, &quot;href&quot;: &quot;lessons/w7-lincomb.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="layer4" class="sec">6.4 Build-up: independent normals stay normal</h2><p>If the \(X_i\) are independent and normal, then \(\sum a_iX_i\) is <b>also normal</b>, with the mean and variance from the rules above. So you can standardise.</p>
+<p>Example (practice Q2 type): \(X_1,\dots,X_5\) iid \(\operatorname{Normal}(2,25)\) and \(Y=2X_1+X_2+3X_3+X_4+X_5\). $$\mathbb{E}[Y]=(2+1+3+1+1)\cdot2=16,\qquad \operatorname{Var}(Y)=(4+1+9+1+1)\cdot25=400.$$ So \(Y\sim\operatorname{Normal}(16,20^2)\) and \(\Pr(Y\ge10)=\Pr\big(Z\ge-0.3\big)=1-F_Z(-0.3)\approx0.618\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X_1,X_2\\) iid \\(\\operatorname{Normal}(1,4)\\). Find \\(\\Pr(X_1+X_2\\gt2+\\sqrt8)\\) (4 decimals).&quot;, &quot;a&quot;: 0.15865525393145707, &quot;tol&quot;: 0.001, &quot;e&quot;: &quot;\\(X_1+X_2\\sim\\operatorname{Normal}(2,8)\\). Standardise: \\(\\Pr(Z\\gt1)=1-F_Z(1)\\approx0.1587\\).&quot;, &quot;id&quot;: &quot;w7-lincomb-L4&quot;, &quot;sub&quot;: &quot;w7-lincomb&quot;, &quot;w&quot;: 7, &quot;href&quot;: &quot;lessons/w7-lincomb.html&quot;}"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$\mathbb{E}\Big[\sum_{i=1}^na_iX_i\Big]=\sum_{i=1}^na_i\,\mathbb{E}[X_i],\qquad \operatorname{Var}\Big(\sum_{i=1}^na_iX_i\Big)=\sum_{i=1}^na_i^2\operatorname{Var}(X_i)\quad(\text{independent or uncorrelated})$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(a_i\)</td><td>constant weight on \(X_i\) (can be negative)</td></tr><tr><td>\(a_i^2\)</td><td>the squared weight used for variances</td></tr><tr><td>\(\operatorname{Var}(X_i)\)</td><td>variance of the \(i\)-th piece</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;The sample mean uses weights \\(a_i=\\tfrac1n\\). So \\(\\operatorname{Var}(\\overline{X})=\\)&quot;, &quot;o&quot;: [&quot;\\(\\tfrac{\\sigma^2}{n}\\)&quot;, &quot;\\(\\tfrac{\\sigma^2}{n^2}\\)&quot;, &quot;\\(n\\sigma^2\\)&quot;, &quot;\\(\\sigma^2\\)&quot;], &quot;a&quot;: 0, &quot;e&quot;: &quot;\\(\\sum a_i^2=n\\cdot\\tfrac1{n^2}=\\tfrac1n\\), so \\(\\tfrac{\\sigma^2}{n}\\). Option B forgets there are \\(n\\) terms.&quot;, &quot;id&quot;: &quot;w7-lincomb-formula&quot;, &quot;sub&quot;: &quot;w7-lincomb&quot;, &quot;w&quot;: 7, &quot;href&quot;: &quot;lessons/w7-lincomb.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p>Forgetting to square the coefficient: \(\operatorname{Var}(3X)=9\operatorname{Var}(X)\), not \(3\operatorname{Var}(X)\).</p></div><div class="box trap"><p>Subtracting variances for \(X-Y\).</p></div><div class="box trap"><p>Adding standard deviations instead of variances.</p></div><div class="box trap"><p>Using the variance rule for dependent variables. It needs independence or zero correlation. (The mean rule always works.)</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>Means follow the weights: \(\sum a_i\mathbb{E}[X_i]\).</li><li>Variances follow the squared weights (independent pieces): \(\sum a_i^2\operatorname{Var}(X_i)\).</li><li>Independent normals combine into a normal: compute mean and variance, then standardise.</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Means copy, variances square.'</strong></p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>\(X_i\sim\operatorname{Normal}(0,\tfrac{1}{i^2})\) independently for \(i=1,\dots,4\), and \(Y=\sum_{i=1}^4iX_i\). Find \(\operatorname{Var}(Y)\) and \(\Pr(Y\gt2)\).</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>\(\operatorname{Var}(Y)=\sum i^2\cdot\tfrac1{i^2}=4\), and \(\mathbb{E}[Y]=0\). So \(Y\sim\operatorname{Normal}(0,4)\) and \(\Pr(Y\gt2)=\Pr(Z\gt1)=1-F_Z(1)\approx0.1587\).</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w7-pa-2.html">Week 7 PA Q2</a>: Distribution of a linear combination of independent normals.</li><li><a href="../q/w7-ga-3.html">Week 7 GA Q3</a>: Variance of weighted averages: squared weights.</li><li><a href="../q/w7-ga-7.html">Week 7 GA Q7</a>: Variance of a linear combination of independent variables.</li><li><a href="../q/w7-ga-11.html">Week 7 GA Q11</a>: Variance of a weighted sum of uncorrelated variables.</li><li><a href="../q/w7-ga-14.html">Week 7 GA Q14</a>: Comparing variances of linear combinations with negative coefficients.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w7-lincomb">Mark as done</button> <a class="btn" href="../practice/w7.html?sub=w7-lincomb">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../lessons/w7-sample.html"><small>← Previous</small>iid samples, the sample mean and the sample variance</a><a class="next" href="../lessons/w7-prop.html"><small>Next →</small>The sample proportion: estimating a probability from data</a></nav></main><aside class="toc"></aside></div></body></html>

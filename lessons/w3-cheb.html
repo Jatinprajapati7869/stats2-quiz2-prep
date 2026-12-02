@@ -1,0 +1,114 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Markov and Chebyshev: bounds from just the mean and variance · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class=""><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details open><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class=""><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class="current"><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class=""><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class=""><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class=""><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class=""><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class=""><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class=""><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w3.html">Week 3</a> › Lesson</div><span class="tag b">Week 3</span><span class="tag">~25 min</span>
+<h1>Markov and Chebyshev: bounds from just the mean and variance</h1>
+<p class="muted">How to guarantee that a rare event is rare, even when you do not know the distribution.</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Tail probability</b><p>\(\Pr(X\ge c)\) is the chance that \(X\) is at least \(c\): the 'far end' of the distribution.</p></div><div class="card"><b>Absolute value as distance</b><p>\(\lvert X-\mu\rvert\) is how far \(X\) is from \(\mu\). \(\lvert X-60\rvert\ge40\) means \(X\ge100\) or \(X\le20\).</p></div><div class="card"><b>Mean and variance</b><p>\(\mu=\mathbb{E}X\) and \(\sigma^2=\operatorname{Var}X\). These are all you need here.</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>Sometimes you know only the mean and the variance, not the whole distribution. Can you still say something safe about rare events? Yes: Markov and Chebyshev give <strong>guaranteed upper limits</strong> on tail probabilities. They are not exact. They hold for <strong>every</strong> distribution with those numbers, so they are loose.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;Markov and Chebyshev give&quot;, &quot;o&quot;: [&quot;approximate probabilities that are usually very close&quot;, &quot;lower bounds on tail probabilities&quot;, &quot;guaranteed bounds that hold for every distribution with those numbers&quot;, &quot;exact probabilities&quot;], &quot;a&quot;: 2, &quot;e&quot;: &quot;They are universal but loose upper bounds on tails.&quot;, &quot;id&quot;: &quot;w3-cheb-big&quot;, &quot;sub&quot;: &quot;w3-cheb&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-cheb.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>If the average income in a town is Rs. 30000, then at most 10% of the people can earn Rs. 300000 or more. If more did, the average would be higher than 30000. That is Markov. Chebyshev adds the spread: if almost everyone lives close to the average, very few can be far away.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>Markov: for \(X\ge0\), \(\Pr(X\ge c)\le\tfrac{\mathbb{E}X}{c}\). Chebyshev: for any \(X\), \(\Pr(\lvert X-\mu\rvert\ge c)\le\tfrac{\sigma^2}{c^2}\).</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>Average salary Rs. 60000, SD Rs. 20000. How likely is a salary at or above 100000, or at or below 20000? Both are 40000 from the mean, \(c=40000=2\sigma\). Chebyshev: at most \(\tfrac{\sigma^2}{c^2}=\tfrac{1}{4}\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(\\mu=100\\), \\(\\sigma=10\\). Chebyshev bound on \\(\\Pr(\\lvert X-100\\rvert\\ge30)\\)?&quot;, &quot;a&quot;: 0.1111111111111111, &quot;tol&quot;: 0.002, &quot;e&quot;: &quot;\\(c=30=3\\sigma\\), so \\(\\tfrac19\\approx0.111\\).&quot;, &quot;id&quot;: &quot;w3-cheb-tiny&quot;, &quot;sub&quot;: &quot;w3-cheb&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-cheb.html&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: Markov</h2><p>\(\Pr(X\ge c)\le\tfrac{\mathbb{E}X}{c}\), valid <strong>only if \(X\ge0\)</strong>.</p>
+<p>Example: bookings with mean 10. \(\Pr(X\gt30)=\Pr(X\ge31)\le\tfrac{10}{31}\) for integer \(X\). Markov uses nothing but the mean, so it is very weak.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X\\ge0\\) with mean 3. Markov bound on \\(\\Pr(X\\ge12)\\)?&quot;, &quot;a&quot;: 0.25, &quot;e&quot;: &quot;\\(\\tfrac{3}{12}=0.25\\).&quot;, &quot;id&quot;: &quot;w3-cheb-L1&quot;, &quot;sub&quot;: &quot;w3-cheb&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-cheb.html&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: Chebyshev</h2><p>For any \(X\), centre the event at the mean: \(\Pr(\lvert X-\mu\rvert\ge c)\le\tfrac{\sigma^2}{c^2}\). The complement gives \(\Pr(\lvert X-\mu\rvert\lt c)\ge1-\tfrac{\sigma^2}{c^2}\).</p>
+<p>Ten fair coins: \(\mu=5\), \(\sigma^2=2.5\). \(\Pr(\lvert X-5\rvert\ge2)\le\tfrac{2.5}{4}=0.625\). The exact probability is 0.344, so the bound is true but loose.</p>
+<p>With \(c=k\sigma\): the bound is \(\tfrac1{k^2}\). For \(k=2\): 25% outside, so at least 75% inside.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(\\mu=50\\), \\(\\sigma^2=25\\). Chebyshev lower bound on \\(\\Pr(40\\lt X\\lt60)\\)?&quot;, &quot;a&quot;: 0.75, &quot;e&quot;: &quot;\\(c=10\\): \\(1-\\tfrac{25}{100}=0.75\\).&quot;, &quot;id&quot;: &quot;w3-cheb-L2&quot;, &quot;sub&quot;: &quot;w3-cheb&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-cheb.html&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: using it backwards</h2><p>To guarantee a target probability, solve for the width. Mean 25, variance 16, at least 90% inside: \(1-\tfrac{16}{k^2}\ge0.9\Rightarrow k^2\ge160\Rightarrow k\ge4\sqrt{10}\approx12.65\).</p>
+<p>Interval \((6,14)\) around mean 10 with \(\sigma^2=2\): \(c=4\), so \(\Pr(6\lt X\lt14)\ge1-\tfrac2{16}=\tfrac78\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(\\sigma^2=4\\). Smallest \\(k\\) so that Chebyshev guarantees \\(\\Pr(\\lvert X-\\mu\\rvert\\lt k)\\ge0.84\\)?&quot;, &quot;a&quot;: 5, &quot;tol&quot;: 0.02, &quot;e&quot;: &quot;\\(1-\\tfrac4{k^2}\\ge0.84\\Rightarrow k^2\\ge25\\Rightarrow k=5\\).&quot;, &quot;id&quot;: &quot;w3-cheb-L3&quot;, &quot;sub&quot;: &quot;w3-cheb&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-cheb.html&quot;}"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$\Pr(X\ge c)\le\frac{\mathbb{E}[X]}{c}\ (X\ge0),\qquad \Pr(\lvert X-\mu\rvert\ge c)\le\frac{\sigma^2}{c^2}$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(c\)</td><td>the bar or distance you are asking about</td></tr><tr><td>\(\mu\)</td><td>the mean of \(X\)</td></tr><tr><td>\(\sigma^2\)</td><td>the variance of \(X\)</td></tr><tr><td>\(\lvert X-\mu\rvert\ge c\)</td><td>\(X\) is at least \(c\) away from the mean, on either side</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;Chebyshev bounds \\(\\Pr(\\lvert X-\\mu\\rvert\\ge c)\\) from&quot;, &quot;o&quot;: [&quot;below&quot;, &quot;it gives the exact value&quot;, &quot;both sides&quot;, &quot;above&quot;], &quot;a&quot;: 3, &quot;e&quot;: &quot;It is an upper bound for the tail, which is a lower bound for the inside.&quot;, &quot;id&quot;: &quot;w3-cheb-formula&quot;, &quot;sub&quot;: &quot;w3-cheb&quot;, &quot;w&quot;: 3, &quot;href&quot;: &quot;lessons/w3-cheb.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p>Using Markov on a variable that can be negative (for example a standardised \(Z\)).</p></div><div class="box trap"><p>Saying 'at least' for a tail. Tails get 'at most'; the inside gets 'at least'.</p></div><div class="box trap"><p>Forgetting to centre the event at \(\mu\) and to read \(c\) correctly (distance, not the bar).</p></div><div class="box trap"><p>Treating the bound as the real probability.</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>Markov: non-negative, bound \(\tfrac{\text{mean}}{\text{bar}}\).</li><li>Chebyshev: bound \(\tfrac{\sigma^2}{c^2}\) outside, \(1-\tfrac{\sigma^2}{c^2}\) inside.</li><li>Bounds are guaranteed but loose.</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Mean over the bar; variance over distance squared.'</strong></p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>Scores have mean 70 and standard deviation 5. Use Chebyshev to bound the probability that a score is below 55 or above 85.</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>Both cut-offs are 15 away, \(c=15=3\sigma\). So \(\Pr\le\tfrac{25}{225}=\tfrac19\approx0.111\).</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w3-pa-5.html">Week 3 PA Q5</a>: Chebyshev's inequality for a two-sided tail.</li><li><a href="../q/w3-ga-1.html">Week 3 GA Q1</a>: Chebyshev's inequality with a binomial.</li><li><a href="../q/w3-ga-7.html">Week 3 GA Q7</a>: Markov's inequality for a non-negative integer variable; strict versus non-strict inequality.</li><li><a href="../q/w3-ga-8.html">Week 3 GA Q8</a>: Chebyshev's lower bound for a centred interval.</li><li><a href="../q/w3-ga-18.html">Week 3 GA Q18</a>: Standardisation, and when Markov's inequality may be applied.</li><li><a href="../q/w3-ga-19.html">Week 3 GA Q19</a>: Using Chebyshev's inequality in reverse to find the interval half-width.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w3-cheb">Mark as done</button> <a class="btn" href="../practice/w3.html?sub=w3-cheb">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../lessons/w3-var.html"><small>← Previous</small>Variance, covariance and correlation</a><a class="next" href="../q/w3-pa-1.html"><small>Next →</small>Week 3 PA Q1</a></nav></main><aside class="toc"></aside></div></body></html>

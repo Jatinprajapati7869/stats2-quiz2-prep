@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uniform and exponential distributions · Stats 2 Quiz 2 Prep</title><meta name="description" content="Zero-to-exam prep for IITM Statistics for Data Science 2, Quiz 2 (weeks 1 to 8).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bfd'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3E%CF%83%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../assets/search-index.js"></script><script defer src="../assets/data/pages.js"></script><script defer src="../assets/app.js"></script>
+</head><body data-base="../"><header class="top"><button class="menu" id="menu" aria-label="menu">☰</button><a class="logo" href="../index.html">Stats 2 <span>Quiz 2</span> Prep</a>
+<input id="search" type="search" placeholder="Search lessons, questions, formulas  ( / )" autocomplete="off"><div class="hits" id="hits"></div><button id="theme" aria-label="toggle dark mode">◐</button></header>
+<div class="layout"><nav class="side"><h4>Start here</h4>
+<a href="../index.html" class=""><span class="tick"></span>Start here</a>
+<a href="../how.html" class=""><span class="tick"></span>How to use this site</a>
+<a href="../plan.html" class=""><span class="tick"></span>Day-by-day study plan</a>
+<h4>Weeks</h4>
+<details><summary>Week 1: Joint, marginal, conditional PMFs </summary>
+<a href="../weeks/w1.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w1-joint.html" data-pid="w1-joint" class=""><span class="tick"></span>Joint PMF: one table for two variables</a>
+<a href="../lessons/w1-marginal.html" data-pid="w1-marginal" class=""><span class="tick"></span>Marginal PMF: add across the table</a>
+<a href="../lessons/w1-cond.html" data-pid="w1-cond" class=""><span class="tick"></span>Conditional PMF, the chain rule and Bayes</a>
+<a href="../weeks/w1.html#pa" class=""><span class="tick"></span>Practice assignment (18)</a>
+<a href="../weeks/w1.html#ga" class=""><span class="tick"></span>Graded assignment (19)</a>
+<a href="../practice/w1.html" class=""><span class="tick"></span>New practice (19)</a></details>
+<details><summary>Week 2: Independence, functions, geometric </summary>
+<a href="../weeks/w2.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w2-indep.html" data-pid="w2-indep" class=""><span class="tick"></span>Independence: a cell is row total times column total</a>
+<a href="../lessons/w2-functions.html" data-pid="w2-functions" class=""><span class="tick"></span>Functions of two variables: sum, difference, max, min</a>
+<a href="../lessons/w2-geom.html" data-pid="w2-geom" class=""><span class="tick"></span>Geometric distribution and memorylessness</a>
+<a href="../weeks/w2.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w2.html#ga" class=""><span class="tick"></span>Graded assignment (22)</a>
+<a href="../practice/w2.html" class=""><span class="tick"></span>New practice (22)</a></details>
+<details><summary>Week 3: Expectation and variance </summary>
+<a href="../weeks/w3.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w3-expect.html" data-pid="w3-expect" class=""><span class="tick"></span>Expected value and linearity</a>
+<a href="../lessons/w3-var.html" data-pid="w3-var" class=""><span class="tick"></span>Variance, covariance and correlation</a>
+<a href="../lessons/w3-cheb.html" data-pid="w3-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds from just the mean and variance</a>
+<a href="../weeks/w3.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w3.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w3.html" class=""><span class="tick"></span>New practice (17)</a></details>
+<details open><summary>Week 4: CDF, PDF, uniform, exponential, normal </summary>
+<a href="../weeks/w4.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w4-cdf.html" data-pid="w4-cdf" class=""><span class="tick"></span>Density and CDF: probability as area</a>
+<a href="../lessons/w4-unexp.html" data-pid="w4-unexp" class="current"><span class="tick"></span>Uniform and exponential distributions</a>
+<a href="../lessons/w4-normal.html" data-pid="w4-normal" class=""><span class="tick"></span>The normal distribution and standardising</a>
+<a href="../weeks/w4.html#pa" class=""><span class="tick"></span>Practice assignment (11)</a>
+<a href="../weeks/w4.html#ga" class=""><span class="tick"></span>Graded assignment (21)</a>
+<a href="../practice/w4.html" class=""><span class="tick"></span>New practice (23)</a></details>
+<details><summary>Week 5: Mixed RVs, functions, E/Var <span class="wtag">70%</span></summary>
+<a href="../weeks/w5.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w5-mixed.html" data-pid="w5-mixed" class=""><span class="tick"></span>One discrete, one continuous: mixtures and Bayes with densities</a>
+<a href="../lessons/w5-transform.html" data-pid="w5-transform" class=""><span class="tick"></span>Functions of a continuous random variable: the PDF of a transformed variable</a>
+<a href="../lessons/w5-expect.html" data-pid="w5-expect" class=""><span class="tick"></span>Expected value and variance of a continuous random variable</a>
+<a href="../lessons/w5-cheb.html" data-pid="w5-cheb" class=""><span class="tick"></span>Markov and Chebyshev: bounds that need almost nothing</a>
+<a href="../weeks/w5.html#pa" class=""><span class="tick"></span>Practice assignment (13)</a>
+<a href="../weeks/w5.html#ga" class=""><span class="tick"></span>Graded assignment (20)</a>
+<a href="../practice/w5.html" class=""><span class="tick"></span>New practice (29)</a></details>
+<details><summary>Week 6: Joint densities <span class="wtag">70%</span></summary>
+<a href="../weeks/w6.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w6-joint.html" data-pid="w6-joint" class=""><span class="tick"></span>Joint density: probability as volume</a>
+<a href="../lessons/w6-marginal.html" data-pid="w6-marginal" class=""><span class="tick"></span>Marginal densities and independence</a>
+<a href="../lessons/w6-cond.html" data-pid="w6-cond" class=""><span class="tick"></span>Conditional density and conditional expectation</a>
+<a href="../lessons/w6-regions.html" data-pid="w6-regions" class=""><span class="tick"></span>Word problems: turning a story into a region</a>
+<a href="../weeks/w6.html#pa" class=""><span class="tick"></span>Practice assignment (7)</a>
+<a href="../weeks/w6.html#ga" class=""><span class="tick"></span>Graded assignment (24)</a>
+<a href="../practice/w6.html" class=""><span class="tick"></span>New practice (28)</a></details>
+<details><summary>Week 7: Samples and the WLLN <span class="wtag">70%</span></summary>
+<a href="../weeks/w7.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w7-sample.html" data-pid="w7-sample" class=""><span class="tick"></span>iid samples, the sample mean and the sample variance</a>
+<a href="../lessons/w7-lincomb.html" data-pid="w7-lincomb" class=""><span class="tick"></span>Sums and linear combinations of independent random variables</a>
+<a href="../lessons/w7-prop.html" data-pid="w7-prop" class=""><span class="tick"></span>The sample proportion: estimating a probability from data</a>
+<a href="../lessons/w7-wlln.html" data-pid="w7-wlln" class=""><span class="tick"></span>The weak law of large numbers: how close is the sample mean?</a>
+<a href="../weeks/w7.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w7.html#ga" class=""><span class="tick"></span>Graded assignment (26)</a>
+<a href="../practice/w7.html" class=""><span class="tick"></span>New practice (35)</a></details>
+<details><summary>Week 8: MGF, CLT, gamma family <span class="wtag">70%</span></summary>
+<a href="../weeks/w8.html" class=""><span class="tick"></span>Overview & path</a>
+<a href="../lessons/w8-mgf.html" data-pid="w8-mgf" class=""><span class="tick"></span>Moment generating functions: one function that stores a whole distribution</a>
+<a href="../lessons/w8-clt.html" data-pid="w8-clt" class=""><span class="tick"></span>The Central Limit Theorem: why sums and averages turn normal</a>
+<a href="../lessons/w8-gamma.html" data-pid="w8-gamma" class=""><span class="tick"></span>The distribution family: gamma, chi-square, beta, Cauchy and sums of normals</a>
+<a href="../lessons/w8-mean.html" data-pid="w8-mean" class=""><span class="tick"></span>The sample mean: its distribution, and how many samples you need</a>
+<a href="../weeks/w8.html#pa" class=""><span class="tick"></span>Practice assignment (10)</a>
+<a href="../weeks/w8.html#ga" class=""><span class="tick"></span>Graded assignment (16)</a>
+<a href="../practice/w8.html" class=""><span class="tick"></span>New practice (37)</a></details>
+<h4>Test yourself</h4>
+<a href="../adaptive.html" class=""><span class="tick"></span>Adaptive quiz</a>
+<a href="../mock.html?paper=1" class=""><span class="tick"></span>Mock Quiz 2: Paper 1</a>
+<a href="../mock.html?paper=2" class=""><span class="tick"></span>Mock Quiz 2: Paper 2</a>
+<a href="../mistakes.html" class=""><span class="tick"></span>Mistake log</a>
+<a href="../progress.html" class=""><span class="tick"></span>My progress</a>
+<h4>Review</h4>
+<a href="../flashcards.html" class=""><span class="tick"></span>Flashcards</a>
+<a href="../formulas.html" class=""><span class="tick"></span>Formula sheet</a>
+<a href="../cheatsheet.html" class=""><span class="tick"></span>One-page cheat sheet</a>
+<a href="../pairs.html" class=""><span class="tick"></span>Confused pairs</a>
+<a href="../glossary.html" class=""><span class="tick"></span>Glossary</a>
+<a href="../lastnight.html" class=""><span class="tick"></span>Last-night review</a>
+<a href="../lab.html" class=""><span class="tick"></span>Interactive lab</a></nav><main><div class="crumb"><a href="../weeks/w4.html">Week 4</a> › Lesson</div><span class="tag b">Week 4</span><span class="tag">~30 min</span>
+<h1>Uniform and exponential distributions</h1>
+<p class="muted">The flat distribution and the waiting-time distribution, including the memoryless property.</p>
+<h2 id="prereq" class="sec">1. What you need first</h2><div class="card"><b>Integrals as area</b><p>\(\int_a^bf(x)\,dx\) is the area under \(f\) between \(a\) and \(b\). For example \(\int_0^1 2x\,dx=1\), the area of a triangle with base 1 and height 2.</p></div><div class="card"><b>Conditional probability</b><p>\(\Pr(A\mid B)=\tfrac{\Pr(A\cap B)}{\Pr(B)}\): shrink the world to \(B\), then ask how much of it is \(A\).</p></div><div class="card"><b>Exponential function</b><p>\(e^{-x}\) starts at 1 and decays towards 0. \(e^{-1}\approx0.3679\) and \(e^{-2}\approx0.1353\).</p></div>
+<h2 id="big" class="sec">2. The big picture</h2><p>Two simple models cover most exam questions. If a value is equally likely anywhere in an interval, it is <strong>uniform</strong>. If you wait for a random event that has no memory of the past (a call, a failure), the waiting time is <strong>exponential</strong>.</p>
+<p>Both have short formulas, and both can be solved with one picture: a flat rectangle, or a decaying curve.</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;Which variable has no memory of the time already waited?&quot;, &quot;o&quot;: [&quot;Exponential&quot;, &quot;Uniform&quot;, &quot;All of them&quot;, &quot;Normal&quot;], &quot;a&quot;: 0, &quot;e&quot;: &quot;Only the exponential is memoryless.&quot;, &quot;id&quot;: &quot;w4-unexp-big&quot;, &quot;sub&quot;: &quot;w4-unexp&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-unexp.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="analogy" class="sec">3. A real-life picture</h2><div class="box analogy"><p>Uniform: a spinner that is equally likely to stop anywhere along a ruler from 5 to 15. The chance it stops below 8 is the fraction of the ruler below 8. Exponential: a light bulb that does not age. Having burned for 100 hours tells you nothing about how much longer it will last.</p></div>
+<h2 id="definition" class="sec">4. One-sentence definition</h2><div class="box def"><p>Uniform\([a,b]\): \(f=\tfrac1{b-a}\) on \([a,b]\). Exponential\((\lambda)\): \(f=\lambda e^{-\lambda x}\) for \(x\ge0\), \(\Pr(X\gt x)=e^{-\lambda x}\), mean \(\tfrac1\lambda\).</p></div>
+<h2 id="tiny" class="sec">5. A tiny example</h2><p>\(X\sim\operatorname{Uniform}[0,10]\). \(\Pr(X\gt7)=\tfrac{10-7}{10}=0.3\).</p>
+<p>A call waits on average 4 hours, so \(\lambda=\tfrac14\). \(\Pr(X\gt6)=e^{-6/4}=e^{-1.5}\approx0.2231\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X\\sim\\operatorname{Uniform}[0,10]\\). Find \\(\\Pr(X\\gt7)\\).&quot;, &quot;a&quot;: 0.3, &quot;e&quot;: &quot;Length 3 out of 10.&quot;, &quot;id&quot;: &quot;w4-unexp-tiny&quot;, &quot;sub&quot;: &quot;w4-unexp&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-unexp.html&quot;}"></div>
+<h2 id="layer1" class="sec">6.1 Build-up: uniform</h2><p>Probability is <strong>length over width</strong>: \(\Pr(c\lt X\lt d)=\tfrac{d-c}{b-a}\), as long as \([c,d]\) lies inside \([a,b]\). The mean is the midpoint \(\tfrac{a+b}2\) and the variance is \(\tfrac{(b-a)^2}{12}\).</p>
+<p><strong>Conditional:</strong> given \(X\gt c\), the variable is uniform on \([c,b]\). With \(X\sim\operatorname{Uniform}[5,15]\): \(\Pr(X\lt12\mid X\gt8)=\tfrac{12-8}{15-8}=\tfrac47\approx0.571\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(X\\sim\\operatorname{Uniform}[2,6]\\). Find \\(\\Pr(3\\lt X\\lt5)\\).&quot;, &quot;a&quot;: 0.5, &quot;e&quot;: &quot;\\(\\tfrac{2}{4}\\).&quot;, &quot;id&quot;: &quot;w4-unexp-L1&quot;, &quot;sub&quot;: &quot;w4-unexp&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-unexp.html&quot;}"></div>
+<h2 id="layer2" class="sec">6.2 Build-up: exponential and its rate</h2><p>Always find \(\lambda\) first. If the <strong>mean</strong> is 4, \(\lambda=\tfrac14\). If the <strong>rate</strong> is 4, the mean is \(\tfrac14\).</p>
+<p>\(\Pr(X\gt x)=e^{-\lambda x}\) and \(\Pr(X\le x)=1-e^{-\lambda x}\). Interval: \(\Pr(a\lt X\lt b)=e^{-\lambda a}-e^{-\lambda b}\). The median solves \(e^{-\lambda m}=\tfrac12\): \(m=\tfrac{\ln2}\lambda\). With mean 4: \(m=4\ln2\approx2.77\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;Exponential with mean 5. Find \\(\\Pr(X\\gt10)\\) (4 decimals).&quot;, &quot;a&quot;: 0.1353352832366127, &quot;tol&quot;: 0.0005, &quot;e&quot;: &quot;\\(\\lambda=0.2\\), \\(e^{-2}\\approx0.1353\\).&quot;, &quot;id&quot;: &quot;w4-unexp-L2&quot;, &quot;sub&quot;: &quot;w4-unexp&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-unexp.html&quot;}"></div>
+<h2 id="layer3" class="sec">6.3 Build-up: memoryless</h2><p>\(\Pr(X\gt s+t\mid X\gt s)=\tfrac{e^{-\lambda(s+t)}}{e^{-\lambda s}}=e^{-\lambda t}\). The part already waited cancels.</p>
+<p>With \(\lambda=0.2\): \(\Pr(X\gt9\mid X\gt4)=e^{-0.2\cdot5}=e^{-1}\approx0.3679\). Independent components multiply: two with \(\lambda=0.1\) both last past 10 hours with probability \(e^{-1}\cdot e^{-1}=e^{-2}\approx0.1353\).</p><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;t&quot;: &quot;num&quot;, &quot;q&quot;: &quot;\\(\\lambda=0.2\\). Find \\(\\Pr(X\\gt9\\mid X\\gt4)\\) (4 decimals).&quot;, &quot;a&quot;: 0.36787944117144233, &quot;tol&quot;: 0.0005, &quot;e&quot;: &quot;Memoryless: \\(e^{-0.2\\cdot5}=e^{-1}\\approx0.3679\\).&quot;, &quot;id&quot;: &quot;w4-unexp-L3&quot;, &quot;sub&quot;: &quot;w4-unexp&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-unexp.html&quot;}"></div>
+<h2 id="formula" class="sec">7. Now the formula</h2><div class="dm">$$\text{Uniform: }\Pr=\frac{\text{length}}{b-a};\qquad \text{Exponential: }\Pr(X\gt x)=e^{-\lambda x},\ \ \mathbb{E}X=\frac1\lambda$$</div><table><tr><th>Symbol</th><th>What it means</th></tr><tr><td>\(a,b\)</td><td>the ends of the uniform interval</td></tr><tr><td>\(\lambda\)</td><td>the exponential **rate** (events per unit time)</td></tr><tr><td>\(\tfrac1\lambda\)</td><td>the mean waiting time</td></tr><tr><td>\(e^{-\lambda x}\)</td><td>the chance of waiting longer than \(x\)</td></tr></table><div class="small muted" style="margin-top:14px">Check your understanding</div><div data-q="{&quot;q&quot;: &quot;An exponential has mean 8. Then \\(\\lambda\\) is&quot;, &quot;o&quot;: [&quot;\\(8\\)&quot;, &quot;\\(64\\)&quot;, &quot;\\(\\tfrac1{64}\\)&quot;, &quot;\\(\\tfrac18\\)&quot;], &quot;a&quot;: 3, &quot;e&quot;: &quot;The mean is \\(\\tfrac1\\lambda\\).&quot;, &quot;id&quot;: &quot;w4-unexp-formula&quot;, &quot;sub&quot;: &quot;w4-unexp&quot;, &quot;w&quot;: 4, &quot;href&quot;: &quot;lessons/w4-unexp.html&quot;, &quot;t&quot;: &quot;mcq&quot;}"></div>
+<h2 id="traps" class="sec">8. Traps and look-alikes</h2><div class="box trap"><p>Using the mean as the rate (writing \(e^{-4x}\) for mean 4).</p></div><div class="box trap"><p>Writing \(\Pr(X\gt x)=1-e^{-\lambda x}\). That is the CDF.</p></div><div class="box trap"><p>Uniform conditional: using the old width instead of the new range.</p></div><div class="box trap"><p>Forgetting that the memoryless trick applies only to the exponential.</p></div>
+<h2 id="summary" class="sec">9. Three-line summary</h2><ol><li>Uniform: length over width, mean is the midpoint.</li><li>Exponential: \(\lambda=\tfrac1{\text{mean}}\), tail \(e^{-\lambda x}\).</li><li>Memoryless: \(\Pr(X\gt s+t\mid X\gt s)=e^{-\lambda t}\).</li></ol><div class="box tip"><h4>Memory trick</h4><p><strong>'Uniform is a stick; exponential has no memory.'</strong></p></div>
+<h2 id="practice" class="sec">10. Practice problem</h2><div class="card"><p>An exponential waiting time has mean 8 minutes. Find \(\Pr(X\gt12\mid X\gt4)\) and the median.</p><details class="reveal"><summary>Try it on paper first, then reveal the solution</summary><p>\(\lambda=\tfrac18\). Memoryless: \(e^{-8/8}=e^{-1}\approx0.3679\). Median: \(8\ln2\approx5.545\).</p></details></div>
+<h2 id="assign" class="sec">Assignment questions on this idea</h2><ul><li><a href="../q/w4-pa-7.html">Week 4 PA Q7</a>: Exponential CDF and interval probabilities; mean versus rate.</li><li><a href="../q/w4-ga-3.html">Week 4 GA Q3</a>: Tail probability from an exponential CDF.</li><li><a href="../q/w4-ga-4.html">Week 4 GA Q4</a>: Interval probability \(F(b)-F(a)\) with \(a\) outside the support.</li><li><a href="../q/w4-ga-6.html">Week 4 GA Q6</a>: Interval probability from an exponential density.</li><li><a href="../q/w4-ga-8.html">Week 4 GA Q8</a>: Exponential tail \(e^{-\lambda x}\) with \(\lambda=\tfrac1{500}\).</li><li><a href="../q/w4-ga-13.html">Week 4 GA Q13</a>: Exponential tail probability from a CDF.</li><li><a href="../q/w4-ga-14.html">Week 4 GA Q14</a>: Conditional probability with a uniform distribution.</li><li><a href="../q/w4-ga-17i.html">Week 4 GA Q17(i)</a>: Probability for a uniform variable: length ratio.</li><li><a href="../q/w4-ga-17ii.html">Week 4 GA Q17(ii)</a>: Conditional probability for a uniform distribution.</li></ul>
+<p><button class="btn primary" id="markdone" data-id="w4-unexp">Mark as done</button> <a class="btn" href="../practice/w4.html?sub=w4-unexp">Practise this topic →</a></p><nav class="pager"><a class="prev" href="../lessons/w4-cdf.html"><small>← Previous</small>Density and CDF: probability as area</a><a class="next" href="../lessons/w4-normal.html"><small>Next →</small>The normal distribution and standardising</a></nav></main><aside class="toc"></aside></div></body></html>
